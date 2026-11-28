@@ -13,8 +13,10 @@ const json = (body, status = 200) =>
 function originAllowed(request, env) {
   const origin = request.headers.get("origin");
   if (!origin) return true; // non-browser clients; Formspree still filters spam
-  const self = new URL(request.url).origin;
-  if (origin === self) return true;
+  const self = new URL(request.url);
+  if (origin === self.origin) return true;
+  // Local testing through a Cloudflare quick tunnel (webrun): the Worker sees localhost, the browser sees trycloudflare.com.
+  if (self.hostname === "localhost" && /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(origin)) return true;
   const allowed = (env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean);
   return allowed.includes(origin);
 }

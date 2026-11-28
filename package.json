@@ -8,6 +8,7 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
+    "cloudflared": "^0.7.3",
     "wrangler": "^4.50.0"
   }
 }
