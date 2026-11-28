@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "techtonicflow",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-16",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Only the API runs through the Worker; every page is served straight from Cloudflare's edge.
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    // Where contact requests are forwarded. Change this if you ever swap form providers.
+    "FORMSPREE_ENDPOINT": "https://formspree.io/f/mpqpboqe",
+    // The form only accepts posts from this site's own address. Add extra origins here, comma-separated, if you ever need to.
+    "ALLOWED_ORIGINS": ""
+  },
+  "observability": { "enabled": true }
+}
