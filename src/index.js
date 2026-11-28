@@ -2,7 +2,7 @@
 // Static pages in /public are served directly by Cloudflare.
 // This script only handles /api/* — the contact form.
 
-const MAX = { name: 100, email: 200, company: 150, area: 60, timeline: 60, message: 5000 };
+const MAX = { name: 100, email: 200, company: 150, area: 300, timeline: 60, estimate: 300, message: 5000 };
 
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -50,8 +50,9 @@ async function handleContact(request, env) {
     name: clean(raw.name, MAX.name),
     email: clean(raw.email, MAX.email),
     company: clean(raw.company, MAX.company),
-    area: clean(raw.area, MAX.area),
+    area: clean([].concat(raw.area ?? []).join(", "), MAX.area),
     timeline: clean(raw.timeline, MAX.timeline),
+    estimate: clean(raw.estimate, MAX.estimate),
     message: clean(raw.message, MAX.message),
   };
 
@@ -83,6 +84,11 @@ async function handleContact(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/book") {
+      // Sends visitors to your Microsoft Bookings page (set BOOKING_URL in wrangler.jsonc).
+      const target = (env.BOOKING_URL || "").trim();
+      return Response.redirect(target.startsWith("https://") ? target : `${url.origin}/#contact`, 302);
+    }
     if (url.pathname === "/api/contact") return handleContact(request, env);
     if (url.pathname === "/api/health") return json({ ok: true });
     if (url.pathname.startsWith("/api/")) return json({ ok: false, error: "Not found." }, 404);

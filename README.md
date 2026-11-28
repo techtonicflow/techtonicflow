@@ -42,6 +42,18 @@ To preview locally first: `npx wrangler dev`, then open http://localhost:8787
 If you buy a domain (e.g. techtonicflow.co.uk) and add it to Cloudflare, go to your Worker ->
 Settings -> Domains & Routes -> Add -> Custom domain. HTTPS is set up automatically.
 
+## Booking calls from your Outlook calendar
+
+The "Book a call" buttons go to `/book`, which the Worker redirects to your Microsoft Bookings page.
+Bookings reads your Outlook calendar, so people can only pick times you're free, and the meeting
+lands in your calendar with a Teams link.
+
+1. Go to https://outlook.office.com/bookwithme (or open Bookings from the Microsoft 365 app launcher).
+2. Create a meeting type, e.g. "30-minute intro call", set your available hours, make it public.
+3. Copy its link and paste it into `BOOKING_URL` in `wrangler.jsonc`, then commit and push.
+
+Until `BOOKING_URL` is set, `/book` takes people to the contact form instead.
+
 ## Common edits
 
 - Change text: edit `public/index.html`, then deploy again.

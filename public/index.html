@@ -3,207 +3,365 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TechTonicFlow · Power Automate, Copilot Studio &amp; UiPath automation</title>
-  <meta name="description" content="TechTonicFlow is Stephen's freelance automation practice: Power Automate flows, Copilot Studio agents and UiPath robots, designed, built and supported into production.">
-  <meta name="theme-color" content="#161B26">
+  <title>TechTonicFlow · Automation, AI and integration consultancy</title>
+  <meta name="description" content="TechTonicFlow is Stephen's freelance automation practice: Copilot Studio agents, Power Automate, UiPath, APIs, Azure and SQL, designed, built and supported into production.">
+  <meta name="theme-color" content="#0C1022">
   <meta property="og:title" content="TechTonicFlow · Automation & AI">
-  <meta property="og:description" content="Power Automate, Copilot Studio and UiPath, from first idea to production and hypercare.">
+  <meta property="og:description" content="Copilot Studio, Power Automate, UiPath, APIs, Azure and SQL, from first idea to production and hypercare.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+  <!-- Icon set -->
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 4h6M9 13v1M15 13v1M2 13v3M22 13v3"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="6" rx="1.5"/><rect x="14" y="15" width="7" height="6" rx="1.5"/><path d="M6.5 9v3.5a2.5 2.5 0 0 0 2.5 2.5h5"/><path d="M12 13l2 2-2 2"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M4 4l6.5 16 2.3-6.7L19.5 11z"/><path d="M13 13l6 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.3 9.1 4.5 4.5 0 0 0 7 18z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-queue" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-6 3-12 7"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.8.8 3 2.6 3.5 5.2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></symbol>
+    <symbol id="i-test" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 4-2 6 2 0 4.5-.5 6-2M9 15l-3-3c1-4 4.5-9 13-9 0 8.5-5 12-9 13z"/><circle cx="15" cy="9" r="1.8"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 5.2 5.2L21 13l-8 8-3-3 8-8M14.5 6.5L13 5a4 4 0 0 0-5.6 5.6L3 15l3 3 4.4-4.4"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  </svg>
+
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="/" aria-label="TechTonicFlow home">
-        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 10.5 L19 8.5 L26 10.5" /><path d="M6 16.5 L13 14.5 L26 16.5" opacity=".65"/><path d="M6 22.5 L20 20.5 L26 22.5" opacity=".35"/><circle cx="19" cy="8.5" r="2.6"/></svg>
-        <span>TechTonic<b>Flow</b></span>
-      </a>
+      <a class="brand" href="/" aria-label="TechTonicFlow home"><img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56"></a>
       <nav aria-label="Main">
-        <a href="#build">What I build</a>
-        <a href="#process">How it runs</a>
-        <a class="nav-cta" href="#contact">Request a project</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#api-ui">API &amp; UI</a>
+        <a href="#process">Process</a>
+        <a href="#savings">Savings</a>
+        <a class="nav-cta" href="#contact"><svg class="i"><use href="#i-send"/></svg>Start a project</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
+    <!-- Hero -->
     <section class="hero">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1>Turn the manual work into a flow.</h1>
-          <p class="lede">I'm Stephen, a freelance automation engineer and consultant. I design, build and support Power&nbsp;Automate flows, Copilot&nbsp;Studio agents and UiPath robots, from the first idea through to production and hypercare.</p>
+          <p class="avail"><span class="pulse" aria-hidden="true"></span>Taking on new projects</p>
+          <h1>I automate the work your team shouldn't be doing.</h1>
+          <p class="lede">I'm Stephen. Through TechTonicFlow I design, build and support Copilot&nbsp;Studio agents, Power&nbsp;Automate flows and UiPath robots, along with the APIs, Azure services and SQL databases that hold them together.</p>
           <div class="hero-actions">
-            <a class="btn" href="#contact">Request a project</a>
-            <a class="btn btn-quiet" href="#build">See what I build</a>
+            <a class="btn" href="#contact"><svg class="i"><use href="#i-send"/></svg>Start a project</a>
+            <a class="btn btn-ghost" href="/book" target="_blank" rel="noopener"><svg class="i"><use href="#i-clock"/></svg>Book a call</a>
           </div>
-          <ul class="stack" aria-label="Platforms">
-            <li>Power Automate</li><li>Copilot Studio</li><li>UiPath</li><li>AI Builder</li><li>Graph API</li><li>Azure</li><li>Power Query</li>
+          <ul class="domains" aria-label="Areas of work">
+            <li data-d="ai"><svg class="i"><use href="#i-sparkle"/></svg>AI &amp; Copilot</li>
+            <li data-d="pp"><svg class="i"><use href="#i-zap"/></svg>Power Platform</li>
+            <li data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath &amp; UI</li>
+            <li data-d="api"><svg class="i"><use href="#i-plug"/></svg>APIs</li>
+            <li data-d="az"><svg class="i"><use href="#i-cloud"/></svg>Azure</li>
+            <li data-d="data"><svg class="i"><use href="#i-db"/></svg>Data &amp; SQL</li>
           </ul>
         </div>
 
-        <figure class="flow" aria-labelledby="flow-cap">
-          <svg viewBox="0 0 420 470" role="img" aria-label="Example automation: invoice email arrives, AI Builder reads it, a manager approves in Teams, a UiPath robot posts it to finance, and it's logged in SharePoint.">
-            <defs>
-              <path id="route" d="M210 62 V408" />
-            </defs>
-            <g class="wire">
-              <path d="M210 62 V408" />
-              <path class="wire-branch" d="M270 320 H290" />
-              <path class="wire-branch" d="M210 278 V290 H350 V300" />
-            </g>
-            <g class="node trig"><rect x="40" y="22" width="340" height="44" rx="10"/><text x="60" y="49">Invoice arrives by email</text><text class="tag" x="362" y="49" text-anchor="end">Outlook</text></g>
-            <g class="node"><rect x="40" y="106" width="340" height="44" rx="10"/><text x="60" y="133">Read supplier, total and PO</text><text class="tag" x="362" y="133" text-anchor="end">AI Builder</text></g>
-            <g class="node"><rect x="40" y="170" width="340" height="44" rx="10"/><text x="60" y="197">Match to open orders</text><text class="tag" x="362" y="197" text-anchor="end">Dataverse</text></g>
-            <g class="node cond"><rect x="40" y="234" width="340" height="44" rx="22"/><text x="60" y="261">Over £5,000?</text><text class="tag" x="362" y="261" text-anchor="end">Condition</text></g>
-            <g class="node"><rect x="40" y="298" width="230" height="44" rx="10"/><text x="60" y="325">Post to finance</text><text class="tag" x="254" y="325" text-anchor="end">UiPath</text></g>
-            <g class="node side"><rect x="290" y="300" width="120" height="40" rx="10"/><text x="350" y="325" text-anchor="middle">Approve in Teams</text></g>
-            <g class="node done"><rect x="40" y="386" width="340" height="44" rx="10"/><text x="60" y="413">Filed and logged</text><text class="tag" x="362" y="413" text-anchor="end">SharePoint</text></g>
-            <circle class="token" r="7">
-              <animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0.069;0.069;0.283;0.283;0.468;0.468;0.653;0.653;0.873;0.873;0.873" keyTimes="0;0.05;0.15;0.25;0.35;0.45;0.55;0.65;0.75;0.85;0.97;1"><mpath href="#route"/></animateMotion>
-            </circle>
-          </svg>
-          <figcaption id="flow-cap">A typical build: one invoice, no copy-and-paste.</figcaption>
-        </figure>
+        <div class="player" id="player">
+          <div class="player-head">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="player-title">Live example</span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Example automations">
+            <button role="tab" aria-selected="true" data-s="0"><svg class="i"><use href="#i-doc"/></svg>Invoices</button>
+            <button role="tab" aria-selected="false" data-s="1"><svg class="i"><use href="#i-bot"/></svg>IT agent</button>
+            <button role="tab" aria-selected="false" data-s="2"><svg class="i"><use href="#i-db"/></svg>Data sync</button>
+            <button role="tab" aria-selected="false" data-s="3"><svg class="i"><use href="#i-globe"/></svg>Portal robot</button>
+          </div>
+          <ol class="steps-live" id="steps-live" aria-live="off">
+            <li data-d="pp"><span class="ico"><svg class="i"><use href="#i-mail"/></svg></span><span class="lbl">Invoice arrives in shared mailbox</span><span class="tool">Outlook</span></li>
+            <li data-d="ai"><span class="ico"><svg class="i"><use href="#i-scan"/></svg></span><span class="lbl">Read supplier, totals and PO lines</span><span class="tool">AI Builder</span></li>
+            <li data-d="data"><span class="ico"><svg class="i"><use href="#i-db"/></svg></span><span class="lbl">Match against open orders</span><span class="tool">Azure SQL</span></li>
+            <li data-d="pp"><span class="ico"><svg class="i"><use href="#i-users"/></svg></span><span class="lbl">Over £5,000? Approve in Teams</span><span class="tool">Approvals</span></li>
+            <li data-d="ui"><span class="ico"><svg class="i"><use href="#i-pointer"/></svg></span><span class="lbl">Key into the finance system</span><span class="tool">UiPath</span></li>
+            <li data-d="pp"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><span class="lbl">File and log the result</span><span class="tool">SharePoint</span></li>
+          </ol>
+          <p class="outcome" id="outcome"><svg class="i"><use href="#i-check"/></svg><span>No re-keying, and every invoice is tracked.</span></p>
+        </div>
       </div>
     </section>
 
-    <section id="build" class="build">
+    <!-- Tech marquee -->
+    <section class="marquee" aria-label="Technologies I work with">
+      <div class="track">
+        <ul>
+          <li data-d="ai">Copilot Studio</li><li data-d="ai">AI Builder</li><li data-d="ai">Azure OpenAI</li><li data-d="pp">Power Automate</li><li data-d="pp">Power Automate Desktop</li><li data-d="pp">Power Apps</li><li data-d="pp">Dataverse</li><li data-d="ui">UiPath Studio</li><li data-d="ui">Orchestrator</li><li data-d="ui">REFramework</li><li data-d="ui">Document Understanding</li><li data-d="api">Microsoft Graph</li><li data-d="api">REST &amp; OAuth 2.0</li><li data-d="api">Custom connectors</li><li data-d="az">Azure Functions</li><li data-d="az">Logic Apps</li><li data-d="az">Azure App Service</li><li data-d="az">Key Vault</li><li data-d="az">Service Bus</li><li data-d="data">Azure SQL</li><li data-d="data">SQL Server &amp; SSMS</li><li data-d="data">Power Query</li><li data-d="data">Power BI</li><li data-d="api">PowerShell</li><li data-d="api">Python</li><li data-d="api">C#</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li data-d="ai">Copilot Studio</li><li data-d="ai">AI Builder</li><li data-d="ai">Azure OpenAI</li><li data-d="pp">Power Automate</li><li data-d="pp">Power Automate Desktop</li><li data-d="pp">Power Apps</li><li data-d="pp">Dataverse</li><li data-d="ui">UiPath Studio</li><li data-d="ui">Orchestrator</li><li data-d="ui">REFramework</li><li data-d="ui">Document Understanding</li><li data-d="api">Microsoft Graph</li><li data-d="api">REST &amp; OAuth 2.0</li><li data-d="api">Custom connectors</li><li data-d="az">Azure Functions</li><li data-d="az">Logic Apps</li><li data-d="az">Azure App Service</li><li data-d="az">Key Vault</li><li data-d="az">Service Bus</li><li data-d="data">Azure SQL</li><li data-d="data">SQL Server &amp; SSMS</li><li data-d="data">Power Query</li><li data-d="data">Power BI</li><li data-d="api">PowerShell</li><li data-d="api">Python</li><li data-d="api">C#</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="caps">
       <div class="wrap">
         <header class="sec-head">
-          <h2>What I build</h2>
-          <p>Real examples of the work, grouped by platform. Most projects use more than one.</p>
+          <h2>Everything an automation needs, from one person</h2>
+          <p>The agent, the flow, the robot, the API behind it, the Azure it runs on and the database it writes to. Filter by area to see the detail.</p>
         </header>
 
-        <article class="stratum">
-          <div class="stratum-name">
-            <h3>Copilot Studio</h3>
-            <p>Agents built, tested and deployed to production, not left as demos.</p>
-          </div>
-          <ul class="examples">
-            <li><b>HR and IT help agents</b> answering from your SharePoint policies and knowledge bases, published in Teams.</li>
-            <li><b>Agents that take action</b>, calling Power Automate flows to raise tickets, book leave or update records.</li>
-            <li><b>Customer-facing agents</b> on your website with hand-off to a person when needed.</li>
-            <li><b>Agent flows and custom topics</b> with generative answers, variables and adaptive cards.</li>
-            <li><b>AI Builder</b> prompts, invoice and receipt extraction, and classification inside your agents.</li>
-            <li><b>Production readiness</b>: environments, DLP policies, solutions and ALM pipelines.</li>
-          </ul>
-        </article>
+        <div class="filters" role="toolbar" aria-label="Filter capabilities">
+          <button class="chip is-on" data-f="all" aria-pressed="true">All <span class="n"></span></button>
+          <button class="chip" data-f="ai" data-d="ai" aria-pressed="false"><svg class="i"><use href="#i-sparkle"/></svg>AI &amp; Copilot <span class="n"></span></button>
+          <button class="chip" data-f="pp" data-d="pp" aria-pressed="false"><svg class="i"><use href="#i-zap"/></svg>Power Platform <span class="n"></span></button>
+          <button class="chip" data-f="ui" data-d="ui" aria-pressed="false"><svg class="i"><use href="#i-pointer"/></svg>UiPath &amp; UI automation <span class="n"></span></button>
+          <button class="chip" data-f="api" data-d="api" aria-pressed="false"><svg class="i"><use href="#i-plug"/></svg>APIs &amp; code <span class="n"></span></button>
+          <button class="chip" data-f="az" data-d="az" aria-pressed="false"><svg class="i"><use href="#i-cloud"/></svg>Azure <span class="n"></span></button>
+          <button class="chip" data-f="data" data-d="data" aria-pressed="false"><svg class="i"><use href="#i-db"/></svg>Data &amp; SQL <span class="n"></span></button>
+        </div>
 
-        <article class="stratum">
-          <div class="stratum-name">
-            <h3>Power Automate</h3>
-            <p>Cloud and desktop flows across Microsoft 365 and beyond.</p>
-          </div>
-          <ul class="examples">
-            <li><b>Outlook</b>: triage shared mailboxes, save attachments, route and reply automatically.</li>
-            <li><b>SharePoint and OneDrive</b>: approvals, document lifecycles, folder and permission management.</li>
-            <li><b>Planner and OneNote</b>: create and track tasks from emails, forms and meetings.</li>
-            <li><b>Excel and Power Query</b>: clean, merge and report on data without manual refreshes.</li>
-            <li><b>Graph API</b> for what standard connectors can't do, plus custom connectors for third-party APIs.</li>
-            <li><b>Azure</b>: Functions, Key Vault, Service Bus and Logic Apps where flows need more muscle.</li>
-            <li><b>Orchestration</b>: start UiPath jobs, call Copilot agents and use AI Builder from a single flow.</li>
-          </ul>
-        </article>
+        <div class="cap-grid" id="cap-grid">
+          <!-- AI & Copilot -->
+          <article class="cap" data-d="ai"><span class="ico"><svg class="i"><use href="#i-bot"/></svg></span><h3>Copilot Studio agents in production</h3><p>Agents grounded in your SharePoint, Dataverse and websites, published to Teams, your intranet or Microsoft 365 Copilot, with authentication and analytics set up properly.</p><ul class="tags"><li>Teams</li><li>Generative answers</li><li>Topics</li><li>Analytics</li></ul></article>
+          <article class="cap" data-d="ai"><span class="ico"><svg class="i"><use href="#i-zap"/></svg></span><h3>Agents that take action</h3><p>Agent flows and tools that let an agent raise tickets, update records, book leave or call any REST API, with hand-off to a person when it can't help.</p><ul class="tags"><li>Agent flows</li><li>Connectors</li><li>MCP</li><li>Human hand-off</li></ul></article>
+          <article class="cap" data-d="ai"><span class="ico"><svg class="i"><use href="#i-scan"/></svg></span><h3>AI Builder and document processing</h3><p>Invoices, receipts, IDs and custom forms read automatically, with confidence checks and a human review step for anything uncertain.</p><ul class="tags"><li>Prebuilt models</li><li>Custom models</li><li>Prompts</li></ul></article>
+          <article class="cap" data-d="ai"><span class="ico"><svg class="i"><use href="#i-sparkle"/></svg></span><h3>Generative AI inside workflows</h3><p>Azure OpenAI and AI Builder prompts to classify emails, summarise cases, draft replies and pull structured data from free text.</p><ul class="tags"><li>Azure OpenAI</li><li>Classification</li><li>Summaries</li></ul></article>
 
-        <article class="stratum">
-          <div class="stratum-name">
-            <h3>UiPath</h3>
-            <p>From a quick attended bot to a fleet of unattended robots.</p>
-          </div>
-          <ul class="examples">
-            <li><b>REFramework</b> dispatcher and performer processes with Orchestrator queues, retries and reporting.</li>
-            <li><b>Agentic automation</b>: UiPath agents that reason over cases and hand off to robots and people.</li>
-            <li><b>Browser automation</b> of web portals and legacy systems with no API.</li>
-            <li><b>Data manipulation</b>: Excel, CSV, DataTables and LINQ at volume.</li>
-            <li><b>Document Understanding</b> for PDFs, scans and forms.</li>
-            <li><b>API and database integration</b>, plus desktop apps such as SAP.</li>
-            <li><b>Orchestrator setup</b>: assets, triggers, credentials, logging and alerting.</li>
-          </ul>
-        </article>
+          <!-- Power Platform -->
+          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-flow"/></svg></span><h3>Power Automate cloud flows</h3><p>Flows across Outlook, SharePoint, OneDrive, Teams, Planner, OneNote, Forms and Excel: triage mailboxes, run approvals, move files and keep lists in sync.</p><ul class="tags"><li>Outlook</li><li>SharePoint</li><li>Planner</li><li>Approvals</li></ul></article>
+          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-pointer"/></svg></span><h3>Power Automate Desktop</h3><p>Desktop flows for Windows apps and websites, attended or unattended, called from cloud flows and run on machine groups.</p><ul class="tags"><li>Desktop flows</li><li>Unattended</li><li>Machine groups</li></ul></article>
+          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-layers"/></svg></span><h3>Power Apps and Dataverse</h3><p>Canvas and model-driven apps as the front end to your automations, on Dataverse tables with proper security roles.</p><ul class="tags"><li>Canvas apps</li><li>Model-driven</li><li>Dataverse</li></ul></article>
+          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-shield"/></svg></span><h3>Governance and ALM</h3><p>Environments, solutions, connection references, environment variables, DLP policies and deployment pipelines, so what works in test also works in production.</p><ul class="tags"><li>Solutions</li><li>Pipelines</li><li>DLP</li><li>CoE kit</li></ul></article>
+
+          <!-- UiPath & UI -->
+          <article class="cap" data-d="ui"><span class="ico"><svg class="i"><use href="#i-queue"/></svg></span><h3>REFramework and queues</h3><p>Dispatcher and performer processes on Orchestrator queues, with retries, business and system exception handling, and reporting on every item.</p><ul class="tags"><li>REFramework</li><li>Queues</li><li>Retries</li></ul></article>
+          <article class="cap" data-d="ui"><span class="ico"><svg class="i"><use href="#i-pointer"/></svg></span><h3>UI automation that doesn't break</h3><p>Modern UI activities, object repositories and stable selectors for desktop apps, SAP, Citrix and remote desktops, with screenshots and logs whenever something fails.</p><ul class="tags"><li>Selectors</li><li>Object repository</li><li>SAP</li><li>Citrix</li></ul></article>
+          <article class="cap" data-d="ui"><span class="ico"><svg class="i"><use href="#i-globe"/></svg></span><h3>Browser and portal automation</h3><p>Supplier portals, government sites and legacy web apps with no API: logging in, searching, downloading, uploading and filling in forms.</p><ul class="tags"><li>Chrome</li><li>Edge</li><li>Downloads</li><li>Form filling</li></ul></article>
+          <article class="cap" data-d="ui"><span class="ico"><svg class="i"><use href="#i-bot"/></svg></span><h3>Agentic automation</h3><p>UiPath agents that reason over a case and decide the next step, working alongside robots and people through Action Center.</p><ul class="tags"><li>UiPath Agents</li><li>Maestro</li><li>Action Center</li></ul></article>
+          <article class="cap" data-d="ui"><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span><h3>Document Understanding</h3><p>PDFs, scans and forms classified and extracted, with validation for low-confidence fields before anything is posted.</p><ul class="tags"><li>Classification</li><li>Extraction</li><li>Validation</li></ul></article>
+          <article class="cap" data-d="ui"><span class="ico"><svg class="i"><use href="#i-gear"/></svg></span><h3>Orchestrator and operations</h3><p>Assets, credentials, triggers, alerts and dashboards set up so robots run reliably without anyone watching them.</p><ul class="tags"><li>Triggers</li><li>Credentials</li><li>Alerts</li><li>Test Suite</li></ul></article>
+
+          <!-- APIs & code -->
+          <article class="cap" data-d="api"><span class="ico"><svg class="i"><use href="#i-plug"/></svg></span><h3>REST APIs and webhooks</h3><p>Consuming and building APIs, with OAuth 2.0, API keys, paging, rate limits and retries handled so integrations keep working at volume.</p><ul class="tags"><li>OAuth 2.0</li><li>Webhooks</li><li>Paging</li><li>Retries</li></ul></article>
+          <article class="cap" data-d="api"><span class="ico"><svg class="i"><use href="#i-users"/></svg></span><h3>Microsoft Graph API</h3><p>Users, groups, mailboxes, calendars, Teams, SharePoint sites and files through Graph, for anything the standard connectors can't do.</p><ul class="tags"><li>Graph</li><li>Entra ID</li><li>App registrations</li></ul></article>
+          <article class="cap" data-d="api"><span class="ico"><svg class="i"><use href="#i-wrench"/></svg></span><h3>Custom connectors</h3><p>OpenAPI-based connectors so your own systems and third-party APIs appear in Power Automate and Copilot Studio like any built-in service.</p><ul class="tags"><li>OpenAPI</li><li>Power Platform</li><li>Auth</li></ul></article>
+          <article class="cap" data-d="api"><span class="ico"><svg class="i"><use href="#i-loop"/></svg></span><h3>Third-party integration</h3><p>CRM, ITSM, HR and finance systems connected end to end, plus public data feeds such as the Companies House streaming API.</p><ul class="tags"><li>CRM</li><li>ITSM</li><li>Finance</li><li>Streaming</li></ul></article>
+          <article class="cap" data-d="api"><span class="ico"><svg class="i"><use href="#i-code"/></svg></span><h3>Scripting and glue code</h3><p>PowerShell, Python, C# and JavaScript for the parts no low-code tool covers: data transforms, admin scripts and custom activities.</p><ul class="tags"><li>PowerShell</li><li>Python</li><li>C#</li><li>JavaScript</li></ul></article>
+
+          <!-- Azure -->
+          <article class="cap" data-d="az"><span class="ico"><svg class="i"><use href="#i-server"/></svg></span><h3>Azure Web Apps</h3><p>Internal tools, APIs and dashboards hosted on Azure App Service, with deployment slots, custom domains and CI/CD.</p><ul class="tags"><li>App Service</li><li>Deployment slots</li><li>CI/CD</li></ul></article>
+          <article class="cap" data-d="az"><span class="ico"><svg class="i"><use href="#i-zap"/></svg></span><h3>Azure Functions and Logic Apps</h3><p>Serverless code and enterprise workflows for when a flow hits its limits: heavy processing, long runs or high volume.</p><ul class="tags"><li>Functions</li><li>Logic Apps</li><li>Timers</li></ul></article>
+          <article class="cap" data-d="az"><span class="ico"><svg class="i"><use href="#i-queue"/></svg></span><h3>Messaging and storage</h3><p>Service Bus queues, Blob Storage and Table Storage to decouple systems and keep work safe when something downstream is down.</p><ul class="tags"><li>Service Bus</li><li>Blob Storage</li><li>Event Grid</li></ul></article>
+          <article class="cap" data-d="az"><span class="ico"><svg class="i"><use href="#i-key"/></svg></span><h3>Identity and secrets</h3><p>Entra ID app registrations, managed identities and Key Vault, so no passwords sit in flows, scripts or config files.</p><ul class="tags"><li>Entra ID</li><li>Managed identity</li><li>Key Vault</li></ul></article>
+          <article class="cap" data-d="az"><span class="ico"><svg class="i"><use href="#i-branch"/></svg></span><h3>DevOps and deployment</h3><p>Azure DevOps and GitHub pipelines that build, test and deploy automations and Azure resources the same way every time.</p><ul class="tags"><li>Azure DevOps</li><li>GitHub Actions</li><li>Bicep</li></ul></article>
+
+          <article class="cap" data-d="az"><span class="ico"><svg class="i"><use href="#i-heart"/></svg></span><h3>Monitoring and alerting</h3><p>Application Insights, Log Analytics and alerts so failures are spotted and fixed before your users notice them.</p><ul class="tags"><li>App Insights</li><li>Log Analytics</li><li>Alerts</li></ul></article>
+
+          <!-- Data & SQL -->
+          <article class="cap" data-d="data"><span class="ico"><svg class="i"><use href="#i-db"/></svg></span><h3>Azure SQL and SQL Server</h3><p>Schema design, stored procedures, views and indexing in SSMS, sized and secured for automations that write thousands of rows a day.</p><ul class="tags"><li>Azure SQL</li><li>SSMS</li><li>T-SQL</li><li>Stored procedures</li></ul></article>
+          <article class="cap" data-d="data"><span class="ico"><svg class="i"><use href="#i-flow"/></svg></span><h3>Data pipelines</h3><p>Loading data from APIs, files and mailboxes into SQL with staging tables, incremental loads, validation and audit trails.</p><ul class="tags"><li>ETL</li><li>Data Factory</li><li>Incremental loads</li></ul></article>
+          <article class="cap" data-d="data"><span class="ico"><svg class="i"><use href="#i-table"/></svg></span><h3>Excel and Power Query</h3><p>Messy spreadsheets cleaned, merged and refreshed automatically with Power Query and Office Scripts, with no manual copy and paste.</p><ul class="tags"><li>Power Query</li><li>Office Scripts</li><li>Excel</li></ul></article>
+          <article class="cap" data-d="data"><span class="ico"><svg class="i"><use href="#i-chart"/></svg></span><h3>Reporting and Power BI</h3><p>Dashboards on top of your automation data showing volumes, exceptions, time saved and SLA performance.</p><ul class="tags"><li>Power BI</li><li>Dataflows</li><li>KPIs</li></ul></article>
+          <article class="cap" data-d="data"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Reconciliation and data quality</h3><p>Automated checks that match records across systems, flag differences and keep an audit trail your finance and compliance teams can trust.</p><ul class="tags"><li>Matching</li><li>Validation</li><li>Audit trail</li></ul></article>
+        </div>
       </div>
     </section>
 
+    <!-- API vs UI -->
+    <section id="api-ui" class="apiui">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2>API first. UI automation when there's no other way.</h2>
+          <p>I pick the sturdiest route into every system. If it has an API I use it. If it doesn't, a robot drives the screens exactly as a person would.</p>
+        </header>
+        <div class="split">
+          <div class="pane" data-d="api">
+            <div class="pane-head"><span class="ico"><svg class="i"><use href="#i-plug"/></svg></span><h3>When there's an API</h3></div>
+            <pre class="code" aria-label="Example Microsoft Graph request"><code><span class="k">GET</span> https://graph.microsoft.com/v1.0/users
+    ?$filter=department eq <span class="s">'Finance'</span>
+    &amp;$select=displayName,mail,jobTitle
+<span class="h">Authorization:</span> Bearer {token from Key Vault}
+
+<span class="c">200 OK</span>
+{ <span class="s">"value"</span>: [ { <span class="s">"displayName"</span>: <span class="s">"Priya Shah"</span>, ... } ] }</code></pre>
+            <ul class="ticks">
+              <li><svg class="i"><use href="#i-check"/></svg>Graph, REST, SOAP and webhooks</li>
+              <li><svg class="i"><use href="#i-check"/></svg>OAuth 2.0, Entra ID and managed identities</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Paging, throttling and retry handled</li>
+            </ul>
+          </div>
+          <div class="pane" data-d="ui">
+            <div class="pane-head"><span class="ico"><svg class="i"><use href="#i-pointer"/></svg></span><h3>When there isn't</h3></div>
+            <pre class="code" aria-label="Example UiPath selector"><code><span class="c">&lt;!-- Supplier portal: invoice search --&gt;</span>
+<span class="k">&lt;html</span> app=<span class="s">'msedge.exe'</span> title=<span class="s">'Invoices*'</span> <span class="k">/&gt;</span>
+<span class="k">&lt;webctrl</span> tag=<span class="s">'INPUT'</span> aaname=<span class="s">'Invoice number'</span> <span class="k">/&gt;</span>
+
+<span class="h">Type Into</span>  "INV-20418"
+<span class="h">Click</span>      "Search"
+<span class="h">On error</span>   screenshot, log, retry x3</code></pre>
+            <ul class="ticks">
+              <li><svg class="i"><use href="#i-check"/></svg>Web portals, desktop apps, SAP and Citrix</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Stable selectors and object repositories</li>
+              <li><svg class="i"><use href="#i-check"/></svg>Screenshots and logs on every failure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
     <section id="process" class="process">
       <div class="wrap">
         <header class="sec-head">
-          <h2>How a project runs</h2>
-          <p>Bring an idea or a half-built project. I can join at any stage, or run it end to end.</p>
+          <h2>From idea to production, then looked after</h2>
+          <p>Bring a rough idea or a half-finished project. I can join at any stage or run the whole thing.</p>
         </header>
-        <ol class="steps">
-          <li><h3>Consultancy</h3><p>We test the idea: is it worth automating, which platform fits, and what the return looks like.</p></li>
-          <li><h3>Solution design</h3><p>Visio process maps, a Solution Design Document and the architecture, signed off before build.</p></li>
-          <li><h3>Agile build</h3><p>Short sprints with regular demos, so you see working automation early and steer it.</p></li>
-          <li><h3>Testing</h3><p>Written test plans, edge cases and exception paths, then user acceptance testing with your team.</p></li>
-          <li><h3>Go live</h3><p>Deployment to production with a release plan, runbook and rollback route.</p></li>
-          <li><h3>Hypercare</h3><p>Close monitoring after launch, quick fixes, and a clean handover with full documentation.</p></li>
+        <ol class="timeline" id="timeline">
+          <li data-d="ai"><span class="ico"><svg class="i"><use href="#i-search"/></svg></span><div><h3>Consultancy</h3><p>We test the idea: is it worth automating, which platform fits, and what return to expect.</p></div></li>
+          <li data-d="pp"><span class="ico"><svg class="i"><use href="#i-pencil"/></svg></span><div><h3>Solution design</h3><p>Visio process maps, a Solution Design Document and the architecture, signed off before any build starts.</p></div></li>
+          <li data-d="ui"><span class="ico"><svg class="i"><use href="#i-loop"/></svg></span><div><h3>Agile build</h3><p>Short sprints with regular demos, so you see working automation early and can steer it.</p></div></li>
+          <li data-d="api"><span class="ico"><svg class="i"><use href="#i-test"/></svg></span><div><h3>Testing</h3><p>Written test plans covering edge cases and exception paths, then user acceptance testing with your team.</p></div></li>
+          <li data-d="az"><span class="ico"><svg class="i"><use href="#i-rocket"/></svg></span><div><h3>Go live</h3><p>Production deployment with a release plan, runbook and a tested rollback route.</p></div></li>
+          <li data-d="data"><span class="ico"><svg class="i"><use href="#i-heart"/></svg></span><div><h3>Hypercare</h3><p>Close monitoring after launch, fast fixes, and a clean handover with full documentation.</p></div></li>
         </ol>
       </div>
     </section>
 
+    <!-- Ways to work -->
+    <section class="ways">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2>Ways to work together</h2>
+          <p>Pick whichever fits. Most clients start with a short conversation about the problem.</p>
+        </header>
+        <div class="ways-grid">
+          <article data-d="ai"><span class="ico"><svg class="i"><use href="#i-briefcase"/></svg></span><h3>Project delivery</h3><p>A defined automation built end to end, from design to hypercare.</p></article>
+          <article data-d="pp"><span class="ico"><svg class="i"><use href="#i-chat"/></svg></span><h3>Consultancy and design</h3><p>Advice, process mapping and design documents for your own team to build from.</p></article>
+          <article data-d="ui"><span class="ico"><svg class="i"><use href="#i-wrench"/></svg></span><h3>Rescue and improve</h3><p>Fixing, hardening or refactoring automations that fail, run slowly or nobody understands.</p></article>
+          <article data-d="data"><span class="ico"><svg class="i"><use href="#i-clock"/></svg></span><h3>Support and hypercare</h3><p>Ongoing monitoring, fixes and small changes for automations already in production.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Savings calculator -->
+    <section id="savings" class="savings">
+      <div class="wrap savings-grid">
+        <div class="savings-copy">
+          <h2>What is the manual work costing you?</h2>
+          <p>Move the sliders to match one repetitive process. It's a rough estimate, but it shows quickly whether a process is worth automating.</p>
+        </div>
+        <div class="calc" id="calc">
+          <div class="slider">
+            <label for="c-hours">Hours spent on it each week <output id="o-hours">10</output></label>
+            <input id="c-hours" type="range" min="1" max="100" value="10">
+          </div>
+          <div class="slider">
+            <label for="c-rate">Cost per hour, including overheads <output id="o-rate">£30</output></label>
+            <input id="c-rate" type="range" min="15" max="120" step="5" value="30">
+          </div>
+          <div class="slider">
+            <label for="c-cover">Share that could be automated <output id="o-cover">70%</output></label>
+            <input id="c-cover" type="range" min="30" max="100" step="5" value="70">
+          </div>
+          <div class="result">
+            <div><span class="big" id="r-hours">364</span><span class="unit">hours back each year</span></div>
+            <div><span class="big" id="r-cost">£10,920</span><span class="unit">in staff time each year</span></div>
+          </div>
+          <button class="btn btn-wide" type="button" id="use-estimate"><svg class="i"><use href="#i-send"/></svg>Add this to my project request</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
     <section id="contact" class="contact">
       <div class="wrap contact-grid">
         <div class="contact-copy">
           <h2>Tell me what you want to automate</h2>
-          <p>A rough description is fine. I'll read it, ask anything I need, and come back with how I'd approach it.</p>
-          <dl class="direct">
-            <dt>Email directly</dt>
-            <dd><a href="mailto:stephen@techtonicflow.onmicrosoft.com">stephen@techtonicflow.onmicrosoft.com</a></dd>
-          </dl>
+          <p>A rough description is fine. I'll read it, ask anything I need, and reply with how I'd approach it.</p>
+          <div class="contact-options">
+            <a class="direct book" href="/book" target="_blank" rel="noopener"><span class="ico"><svg class="i"><use href="#i-clock"/></svg></span><span><small>Prefer to talk it through?</small><strong>Book a 30-minute call</strong></span></a>
+            <a class="direct" href="mailto:stephen@techtonicflow.onmicrosoft.com"><span class="ico"><svg class="i"><use href="#i-mail"/></svg></span><span><small>Or email me directly</small><strong>stephen@techtonicflow.onmicrosoft.com</strong></span></a>
+          </div>
         </div>
 
         <form id="request" class="form" action="/api/contact" method="post" novalidate>
-          <div class="field">
-            <label for="f-name">Name</label>
-            <input id="f-name" name="name" autocomplete="name" required maxlength="100">
-            <p class="err" id="e-name"></p>
-          </div>
-          <div class="field">
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
-            <p class="err" id="e-email"></p>
+          <div class="row">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" autocomplete="name" required maxlength="100">
+              <p class="err" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
+              <p class="err" id="e-email"></p>
+            </div>
           </div>
           <div class="field">
             <label for="f-company">Company <span class="opt">optional</span></label>
             <input id="f-company" name="company" autocomplete="organization" maxlength="150">
           </div>
-          <div class="row">
-            <div class="field">
-              <label for="f-area">Area</label>
-              <select id="f-area" name="area">
-                <option>Not sure yet</option>
-                <option>Copilot Studio</option>
-                <option>Power Automate</option>
-                <option>UiPath</option>
-                <option>Consultancy or design</option>
-                <option>Support for an existing automation</option>
-              </select>
+          <fieldset class="field">
+            <legend>What's it about? <span class="opt">choose any</span></legend>
+            <div class="pick">
+              <label data-d="ai"><input type="checkbox" name="area" value="AI & Copilot"><span><svg class="i"><use href="#i-sparkle"/></svg>AI &amp; Copilot</span></label>
+              <label data-d="pp"><input type="checkbox" name="area" value="Power Platform"><span><svg class="i"><use href="#i-zap"/></svg>Power Platform</span></label>
+              <label data-d="ui"><input type="checkbox" name="area" value="UiPath"><span><svg class="i"><use href="#i-pointer"/></svg>UiPath</span></label>
+              <label data-d="api"><input type="checkbox" name="area" value="APIs & integration"><span><svg class="i"><use href="#i-plug"/></svg>APIs</span></label>
+              <label data-d="az"><input type="checkbox" name="area" value="Azure"><span><svg class="i"><use href="#i-cloud"/></svg>Azure</span></label>
+              <label data-d="data"><input type="checkbox" name="area" value="Data & SQL"><span><svg class="i"><use href="#i-db"/></svg>Data &amp; SQL</span></label>
+              <label data-d="del"><input type="checkbox" name="area" value="Consultancy & design"><span><svg class="i"><use href="#i-pencil"/></svg>Consultancy</span></label>
             </div>
-            <div class="field">
-              <label for="f-timeline">Timeline</label>
-              <select id="f-timeline" name="timeline">
-                <option>Flexible</option>
-                <option>Within a month</option>
-                <option>1 to 3 months</option>
-                <option>Just exploring</option>
-              </select>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Timeline</legend>
+            <div class="pick">
+              <label><input type="radio" name="timeline" value="As soon as possible"><span>As soon as possible</span></label>
+              <label><input type="radio" name="timeline" value="Within 3 months"><span>Within 3 months</span></label>
+              <label><input type="radio" name="timeline" value="Just exploring" checked><span>Just exploring</span></label>
             </div>
-          </div>
+          </fieldset>
           <div class="field">
             <label for="f-message">What do you want to automate?</label>
-            <textarea id="f-message" name="message" rows="6" required maxlength="5000" placeholder="e.g. We key 200 invoices a week from email into our finance system."></textarea>
+            <textarea id="f-message" name="message" rows="6" required maxlength="5000" placeholder="e.g. We key around 200 invoices a week from email into our finance system."></textarea>
             <p class="err" id="e-message"></p>
           </div>
           <div class="hp" aria-hidden="true">
             <label for="f-website">Website</label>
             <input id="f-website" name="website" tabindex="-1" autocomplete="off">
           </div>
+          <input type="hidden" name="estimate" id="f-estimate">
           <input type="hidden" name="started" id="f-started">
-          <button class="btn btn-wide" type="submit">Send request</button>
+          <button class="btn btn-wide" type="submit"><svg class="i"><use href="#i-send"/></svg><span class="btn-label">Send request</span></button>
           <p class="status" id="status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -212,9 +370,14 @@
 
   <footer class="foot">
     <div class="wrap foot-inner">
-      <p><b>TechTonicFlow</b>, automation and AI consultancy</p>
-      <p><a href="mailto:stephen@techtonicflow.onmicrosoft.com">stephen@techtonicflow.onmicrosoft.com</a></p>
-      <p>&copy; <span id="year">2026</span> TechTonicFlow</p>
+      <img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56">
+      <div class="foot-links">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:stephen@techtonicflow.onmicrosoft.com">stephen@techtonicflow.onmicrosoft.com</a>
+      </div>
+      <p class="copy">&copy; <span id="year">2026</span> TechTonicFlow</p>
     </div>
   </footer>
 

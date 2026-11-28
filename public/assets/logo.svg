@@ -1,0 +1,20 @@
+<svg width="304" height="96" viewBox="14 12 304 96" xmlns="http://www.w3.org/2000/svg">
+  <title>TechTonicFlow</title>
+  <circle cx="60" cy="60" r="45" fill="#667eea" opacity="0.14"/>
+  <g transform="translate(30, 30)">
+    <path d="M 10 20 L 40 15 L 50 20 L 45 30 L 15 35 Z" fill="#667eea" opacity="0.9"/>
+    <path d="M 10 20 L 40 15 L 50 20 L 45 30 L 15 35 Z" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+    <path d="M 5 35 L 35 30 L 55 38 L 50 48 L 10 50 Z" fill="#764ba2" opacity="0.85"/>
+    <path d="M 5 35 L 35 30 L 55 38 L 50 48 L 10 50 Z" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
+    <path d="M 8 50 L 38 48 L 52 55 L 47 65 L 13 67 Z" fill="#667eea" opacity="0.75"/>
+    <path d="M 8 50 L 38 48 L 52 55 L 47 65 L 13 67 Z" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+    <path d="M 50 20 L 58 22 L 56 24 Z" fill="#c4b5fd"/>
+    <path d="M 55 38 L 63 40 L 61 42 Z" fill="#c4b5fd"/>
+    <path d="M 52 55 L 60 57 L 58 59 Z" fill="#c4b5fd"/>
+  </g>
+  <path d="M 90 40 Q 100 45 110 42" stroke="#667eea" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 90 60 Q 100 55 110 58" stroke="#764ba2" stroke-width="2" fill="none" opacity="0.6"/>
+  <text x="120" y="55" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#f1f5f9">TechTonic</text>
+  <text x="120" y="82" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#8b9cff">Flow</text>
+  <text x="120" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#a2aaca" letter-spacing="1">AUTOMATION &amp; AI SOLUTIONS</text>
+</svg>
