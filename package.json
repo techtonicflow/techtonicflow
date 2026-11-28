@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "webrun": "node scripts/webrun.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },

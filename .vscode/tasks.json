@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "webrun",
+      "detail": "Install packages if needed, start the site locally and open it in the browser",
+      "type": "shell",
+      "command": "npm.cmd run webrun",
+      "linux": { "command": "npm run webrun" },
+      "osx": { "command": "npm run webrun" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}
