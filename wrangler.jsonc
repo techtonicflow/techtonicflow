@@ -14,7 +14,7 @@
     // Where contact requests are forwarded. Change this if you ever swap form providers.
     "FORMSPREE_ENDPOINT": "https://formspree.io/f/mpqpboqe",
     // Your Microsoft Bookings page (reads your Outlook calendar). Paste the link here; until then /book opens the contact form.
-    "BOOKING_URL": "",
+    "BOOKING_URL": "https://bookings.cloud.microsoft/bookwithme/user/63b55fba185e4b31bc1c036a2aba03d9@TechTonicFlow.onmicrosoft.com?anonymous&ismsaljsauthenabled",
     // The form only accepts posts from this site's own address. Add extra origins here, comma-separated, if you ever need to.
     "ALLOWED_ORIGINS": ""
   },
