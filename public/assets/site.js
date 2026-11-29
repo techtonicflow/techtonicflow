@@ -115,8 +115,9 @@
   }
 
   /* Capability filter + spotlight */
-  const cards = $$(".cap");
-  const chips = $$(".filters .chip");
+  const cards = $$("#cap-grid .cap");
+  const chips = $$("#capabilities .filters .chip");
+  const glow = $$(".cap");
   chips.forEach((c) => {
     const f = c.dataset.f;
     c.querySelector(".n").textContent = f === "all" ? cards.length : cards.filter((k) => k.dataset.d === f).length;
@@ -125,7 +126,7 @@
       cards.forEach((k) => k.classList.toggle("hide", f !== "all" && k.dataset.d !== f));
     });
   });
-  cards.forEach((k) => k.addEventListener("pointermove", (e) => {
+  glow.forEach((k) => k.addEventListener("pointermove", (e) => {
     const r = k.getBoundingClientRect();
     k.style.setProperty("--mx", `${e.clientX - r.left}px`);
     k.style.setProperty("--my", `${e.clientY - r.top}px`);
