@@ -209,10 +209,18 @@ input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border-radius
 
 /* Contact */
 .contact { padding: clamp(72px, 9vw, 120px) 0; }
-.contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
+.contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; grid-template-areas: "copy form" "options form"; grid-template-rows: auto 1fr; gap: 0 clamp(32px, 6vw, 80px); align-items: start; }
+.contact-copy { grid-area: copy; }
+.contact-grid .form { grid-area: form; }
+.contact-options { grid-area: options; }
 .contact-copy h2 { font-size: clamp(2rem, 4vw, 3.1rem); max-width: 13ch; }
 .contact-copy > p { color: var(--muted); margin-top: 16px; max-width: 40ch; }
-.contact-options { display: grid; gap: 12px; margin-top: 32px; }
+.contact-options { display: grid; gap: 12px; margin-top: 32px; align-content: start; }
+.contact-options .or { color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+.form-head { --c: var(--ai); display: flex; align-items: center; gap: 14px; padding-bottom: 20px; margin-bottom: 22px; border-bottom: 1px solid var(--line); }
+.form-head .ico { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; color: #0C1022; background: var(--brand); flex: none; }
+.form-head h3 { font-size: 1.35rem; }
+.form-head p { color: var(--muted); font-size: 0.93rem; margin-top: 2px; }
 .direct { --c: var(--api); display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; transition: border-color .2s, transform .2s; word-break: break-word; }
 .direct.book { --c: var(--data); }
 .direct:hover { border-color: var(--c); transform: translateY(-2px); }
@@ -271,6 +279,8 @@ input:not([type="range"]):focus, textarea:focus { outline: none; border-color: v
 }
 @media (max-width: 900px) {
   .hero-grid, .savings-grid, .contact-grid, .split { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-areas: "copy" "form" "options"; grid-template-rows: auto; }
+  .contact-copy { margin-bottom: 24px; }
   .sec-head { grid-template-columns: 1fr; gap: 12px; }
 }
 @media (max-width: 640px) {
