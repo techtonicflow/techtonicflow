@@ -221,7 +221,7 @@
         form.reset();
         started.value = Date.now();
         status.className = "status ok";
-        status.textContent = `Request sent. I'll reply to ${email}.`;
+        status.textContent = `Thanks, your request has been sent. I'll be in touch at ${email}.`;
       } else {
         showErrors(data.fields);
         status.className = "status bad";
