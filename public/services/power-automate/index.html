@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/assets/site.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://techtonicflow.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://techtonicflow.co.uk/#capabilities"}, {"@type": "ListItem", "position": 3, "name": "Power Automate", "item": "https://techtonicflow.co.uk/services/power-automate/"}]}</script>
+  <link rel="stylesheet" href="/assets/site.css?v=e08344c7">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://techtonicflow.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://techtonicflow.co.uk/#services"}, {"@type": "ListItem", "position": 3, "name": "Power Automate", "item": "https://techtonicflow.co.uk/services/power-automate/"}]}</script>
 </head>
 <body class="sub">
   <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -64,9 +64,9 @@
     <div class="wrap top-inner">
       <a class="brand" href="/" aria-label="TechTonicFlow home"><img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56"></a>
       <nav aria-label="Main">
-        <a href="/#capabilities">Capabilities</a>
+        <a href="/#services">Services</a>
         <a href="/case-studies/">Case studies</a>
-        <a href="/#process">Process</a>
+        <a href="/#process">Lifecycle</a>
         <a class="nav-cta" href="/#contact"><svg class="i"><use href="#i-send"/></svg>Start a project</a>
       </nav>
     </div>
@@ -75,95 +75,120 @@
   <main id="main">
     <section class="page-hero" data-d="pp">
       <div class="wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/#capabilities">Services</a> <span>/</span> <span aria-current="page">Power Automate</span></nav>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/#services">Services</a> <span>/</span> <span aria-current="page">Power Automate</span></nav>
         <p class="kicker">Power Automate Consultant</p>
         <h1>Power Automate flows that keep running</h1>
-        <p class="lede">I design and build Power Automate cloud and desktop flows that take routine work off your team: mailbox triage, approvals, document generation and keeping systems in sync.</p>
+        <p class="lede">Flows that take routine work off your team: mailbox triage, approvals, document generation and keeping your systems in sync.</p>
+        <div class="subnav"><a href="#benefits">Benefits</a><a href="#skills">Skills</a><a href="#case-studies">Case studies (6)</a></div>
       </div>
     </section>
-    <section class="svc-points">
+    <section id="benefits" class="svc-sec" data-d="pp">
       <div class="wrap">
-        <header class="sec-head"><h2>What I build</h2><p>Designed, built, tested and supported into production by one person, so nothing gets lost between teams.</p></header>
-        <div class="cap-grid">
-          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Mailboxes and approvals</h3><p>Shared mailbox monitoring, classification, approvals and alerts in Teams with adaptive cards.</p></article>
-          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Documents generated for you</h3><p>Word and PowerPoint built from templates, merged in the right order and filed automatically.</p></article>
-          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Connected to everything</h3><p>HTTP actions, custom connectors and APIs when the standard connectors are not enough.</p></article>
-          <article class="cap" data-d="pp"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Built for production</h3><p>Solutions, environment variables, error handling and deployment pipelines from day one.</p></article>
+        <h2>What you get</h2>
+        <ul class="benefits">
+            <li><svg class="i"><use href="#i-check"/></svg><span>Hours of copying, pasting and email handling removed every week</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Built on the Microsoft 365 licences you already pay for</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Approvals and alerts in Teams and Outlook, where your team already works</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Packaged as proper solutions, so changes are safe to deploy</span></li>
+        </ul>
+      </div>
+    </section>
+    <section id="skills" class="svc-sec">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+          <article class="skill" data-d="pp"><span class="ico"><svg class="i"><use href="#i-flow"/></svg></span><div><h3>Power Automate cloud flows</h3><p>Flows across Outlook, SharePoint, OneDrive, Teams, Planner, OneNote, Forms and Excel: triage mailboxes, run approvals, move files and keep lists in sync.</p><ul class="tags"><li>Outlook</li><li>SharePoint</li><li>Planner</li><li>Approvals</li></ul></div></article>
+          <article class="skill" data-d="pp"><span class="ico"><svg class="i"><use href="#i-pointer"/></svg></span><div><h3>Power Automate Desktop</h3><p>Desktop flows for Windows apps and websites, attended or unattended, called from cloud flows and run on machine groups.</p><ul class="tags"><li>Desktop flows</li><li>Unattended</li><li>Machine groups</li></ul></div></article>
+          <article class="skill" data-d="pp"><span class="ico"><svg class="i"><use href="#i-layers"/></svg></span><div><h3>Power Apps and Dataverse</h3><p>Canvas and model-driven apps as the front end to your automations, on Dataverse tables with proper security roles.</p><ul class="tags"><li>Canvas apps</li><li>Model-driven</li><li>Dataverse</li></ul></div></article>
+          <article class="skill" data-d="pp"><span class="ico"><svg class="i"><use href="#i-shield"/></svg></span><div><h3>Governance and ALM</h3><p>Environments, solutions, connection references, environment variables, DLP policies and deployment pipelines, so what works in test also works in production.</p><ul class="tags"><li>Solutions</li><li>Pipelines</li><li>DLP</li><li>CoE kit</li></ul></div></article>
         </div>
       </div>
     </section>
-    <section class="cs-list">
+    <section id="case-studies" class="svc-sec">
       <div class="wrap">
-        <header class="sec-head"><h2>Related case studies</h2><p>Projects where this was part of the solution. <a href="/case-studies/">See all 16 case studies</a>.</p></header>
-        <div class="cs-grid">
-        <article class="cap cs" id="executive-search-research" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-users"/></svg></span>
-          <p class="cs-sector">Executive search firm</p>
-          <h3>Multi-agent research pipeline for executive search briefs</h3>
-          <dl>
-            <dt>The problem</dt><dd>Consultants spent hours researching each new search: the hiring company, its competitors and the people involved, then building a branded briefing deck by hand.</dd>
-            <dt>What I built</dt><dd>A chain of AI agents triggered by an incoming email. One classifies the request (job description, brief, proposal or status report, including several at once), one extracts the role details from the email and attachments, others identify competitors by country, research executive profiles and pick logos and images. Power Automate then fills the slide templates and merges them in the right order into one deck.</dd>
-            <dt>The result</dt><dd>A first-draft client briefing deck assembled automatically from a single email.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>AI Builder</li><li>Power Automate</li><li>PowerPoint automation</li><li>SharePoint</li></ul>
-        </article>
-        <article class="cap cs" id="recording-activity-log" data-d="az">
-          <span class="ico"><svg class="i"><use href="#i-cloud"/></svg></span>
-          <p class="cs-sector">Security services company</p>
-          <h3>Call and screen recordings turned into a searchable activity log</h3>
-          <dl>
-            <dt>The problem</dt><dd>The client recorded calls and screen activity but had no practical way to review what had happened across a working day.</dd>
-            <dt>What I built</dt><dd>A pipeline that picks up recordings as they land in OneDrive, moves them to SharePoint, splits them into 30-minute chunks, transcribes them with Azure AI Speech and writes the results to a SQL database. A second phase used Azure AI Vision to turn screen recordings into a timestamped activity log.</dd>
-            <dt>The result</dt><dd>Hours of recordings become a structured, searchable record of the day.</dd>
-          </dl>
-          <ul class="tags"><li>Power Automate</li><li>Azure AI Speech</li><li>Azure AI Vision</li><li>Azure Functions</li><li>Azure SQL</li></ul>
-        </article>
-        <article class="cap cs" id="phishing-check-agent" data-d="pp">
-          <span class="ico"><svg class="i"><use href="#i-mail"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h3>Automated checks for phishing alerts</h3>
-          <dl>
-            <dt>The problem</dt><dd>Security alerts about targeted phishing emails each needed someone to look up whether the sender was a genuine customer and reply.</dd>
-            <dt>What I built</dt><dd>A flow that reads each alert from a shared mailbox, uses an AI extraction agent to pull out the email address and account number, checks them against the billing system&#x27;s APIs and sends a formatted reply confirming whether the address belongs to the account.</dd>
-            <dt>The result</dt><dd>Alerts are answered within minutes, with no manual lookups.</dd>
-          </dl>
-          <ul class="tags"><li>Power Automate</li><li>Copilot Studio</li><li>REST APIs</li><li>Outlook</li></ul>
-        </article>
-        <article class="cap cs" id="customer-record-updates" data-d="api">
-          <span class="ico"><svg class="i"><use href="#i-plug"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h3>Customer record updates through SOAP APIs</h3>
-          <dl>
-            <dt>The problem</dt><dd>Requests to change customer names and contact roles arrived through a form and were updated manually in the billing system.</dd>
-            <dt>What I built</dt><dd>Form submissions trigger a flow that formats and validates the data, then UiPath calls the billing system&#x27;s SOAP APIs to fetch the account, identify the right contact role and update only the name fields, clearing or populating them exactly as required.</dd>
-            <dt>The result</dt><dd>Requests are applied accurately and consistently, with nothing else on the record touched.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath</li><li>Power Automate</li><li>SOAP APIs</li><li>C#</li><li>Microsoft Forms</li></ul>
-        </article>
-        <article class="cap cs" id="robot-operations-dashboard" data-d="ui">
-          <span class="ico"><svg class="i"><use href="#i-chart"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h3>Robot operations dashboard and alerting</h3>
-          <dl>
-            <dt>The problem</dt><dd>There was no single view of which robots had run, failed or overrun across all Orchestrator folders.</dd>
-            <dt>What I built</dt><dd>A scheduled flow that calls the Orchestrator API for every folder, collects the jobs from the last 12 hours and writes them to a SharePoint list dashboard, alongside adaptive-card alerts in Teams when a shared mailbox receives delivery failures.</dd>
-            <dt>The result</dt><dd>The team sees robot health at a glance and hears about problems before users do.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath Orchestrator API</li><li>Power Automate</li><li>SharePoint</li><li>Teams adaptive cards</li></ul>
-        </article>
-        <article class="cap cs" id="form-data-extraction" data-d="del">
-          <span class="ico"><svg class="i"><use href="#i-scan"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h3>Move-in form extraction with AI Builder and UiPath</h3>
-          <dl>
-            <dt>The problem</dt><dd>Customer move-in forms arrived as PDFs and every field, including tick boxes, had to be re-typed.</dd>
-            <dt>What I built</dt><dd>An AI Builder prompt in Power Automate extracts every text field into a consistent structure, returning empty values where a field is missing, while UiPath&#x27;s native PDF activities read the tick-box answers. The combined result is written to a SharePoint list for processing.</dd>
-            <dt>The result</dt><dd>Forms are captured completely and consistently, ready for the next step without re-keying.</dd>
-          </dl>
-          <ul class="tags"><li>AI Builder</li><li>Power Automate</li><li>UiPath</li><li>SharePoint</li></ul>
-        </article>
+        <h2>Case studies</h2>
+        <div class="case-grid">
+          <article class="case" id="executive-search-research" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-users"/></svg></span><span class="case-sector">Executive search firm</span></div>
+            <h3>Multi-agent research pipeline for executive search briefs</h3>
+            <p class="case-out">A first-draft client briefing deck assembled automatically from a single email.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>AI Builder</li><li>Power Automate</li><li>PowerPoint automation</li><li>SharePoint</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Consultants spent hours researching each new search: the hiring company, its competitors and the people involved, then building a branded briefing deck by hand.</p>
+                <h4>What I built</h4><p>A chain of AI agents triggered by an incoming email. One classifies the request (job description, brief, proposal or status report, including several at once), one extracts the role details from the email and attachments, others identify competitors by country, research executive profiles and pick logos and images. Power Automate then fills the slide templates and merges them in the right order into one deck.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="recording-activity-log" data-d="az">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-cloud"/></svg></span><span class="case-sector">Security services company</span></div>
+            <h3>Call and screen recordings turned into a searchable activity log</h3>
+            <p class="case-out">Hours of recordings become a structured, searchable record of the day.</p>
+            <ul class="tags"><li>Power Automate</li><li>Azure AI Speech</li><li>Azure AI Vision</li><li>Azure Functions</li><li>Azure SQL</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>The client recorded calls and screen activity but had no practical way to review what had happened across a working day.</p>
+                <h4>What I built</h4><p>A pipeline that picks up recordings as they land in OneDrive, moves them to SharePoint, splits them into 30-minute chunks, transcribes them with Azure AI Speech and writes the results to a SQL database. A second phase used Azure AI Vision to turn screen recordings into a timestamped activity log.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="phishing-check-agent" data-d="pp">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-mail"/></svg></span><span class="case-sector">IT security</span></div>
+            <h3>Automated checks for phishing alerts</h3>
+            <p class="case-out">Alerts are answered within minutes, with no manual lookups.</p>
+            <ul class="tags"><li>Power Automate</li><li>Copilot Studio</li><li>REST APIs</li><li>Outlook</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Security alerts about targeted phishing emails each needed someone to look up whether the sender was a genuine customer and reply.</p>
+                <h4>What I built</h4><p>A flow that reads each alert from a shared mailbox, uses an AI extraction agent to pull out the email address and account number, checks them against the billing system&#x27;s APIs and sends a formatted reply confirming whether the address belongs to the account.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="customer-record-updates" data-d="api">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-plug"/></svg></span><span class="case-sector">Customer service</span></div>
+            <h3>Customer record updates through SOAP APIs</h3>
+            <p class="case-out">Requests are applied accurately and consistently, with nothing else on the record touched.</p>
+            <ul class="tags"><li>UiPath</li><li>Power Automate</li><li>SOAP APIs</li><li>C#</li><li>Microsoft Forms</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Requests to change customer names and contact roles arrived through a form and were updated manually in the billing system.</p>
+                <h4>What I built</h4><p>Form submissions trigger a flow that formats and validates the data, then UiPath calls the billing system&#x27;s SOAP APIs to fetch the account, identify the right contact role and update only the name fields, clearing or populating them exactly as required.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="robot-operations-dashboard" data-d="ui">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-chart"/></svg></span><span class="case-sector">Automation operations</span></div>
+            <h3>Robot operations dashboard and alerting</h3>
+            <p class="case-out">The team sees robot health at a glance and hears about problems before users do.</p>
+            <ul class="tags"><li>UiPath Orchestrator API</li><li>Power Automate</li><li>SharePoint</li><li>Teams adaptive cards</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>There was no single view of which robots had run, failed or overrun across all Orchestrator folders.</p>
+                <h4>What I built</h4><p>A scheduled flow that calls the Orchestrator API for every folder, collects the jobs from the last 12 hours and writes them to a SharePoint list dashboard, alongside adaptive-card alerts in Teams when a shared mailbox receives delivery failures.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="form-data-extraction" data-d="del">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-scan"/></svg></span><span class="case-sector">Customer onboarding</span></div>
+            <h3>Onboarding form extraction with AI Builder and UiPath</h3>
+            <p class="case-out">Forms are captured completely and consistently, ready for the next step without re-keying.</p>
+            <ul class="tags"><li>AI Builder</li><li>Power Automate</li><li>UiPath</li><li>SharePoint</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Customer onboarding forms arrived as PDFs and every field, including tick boxes, had to be re-typed.</p>
+                <h4>What I built</h4><p>An AI Builder prompt in Power Automate extracts every text field into a consistent structure, returning empty values where a field is missing, while UiPath&#x27;s native PDF activities read the tick-box answers. The combined result is written to a SharePoint list for processing.</p>
+              </div>
+            </details>
+          </article>
         </div>
-        <div class="filters cs-links" aria-label="Other services"><a class="chip" href="/services/copilot-studio/" data-d="ai"><svg class="i"><use href="#i-bot"/></svg>Copilot Studio</a><a class="chip" href="/services/uipath-rpa/" data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath RPA</a><a class="chip" href="/services/api-integration/" data-d="api"><svg class="i"><use href="#i-plug"/></svg>API integration</a><a class="chip" href="/services/document-processing/" data-d="del"><svg class="i"><use href="#i-scan"/></svg>Document processing</a></div>
+        <p class="svc-more"><a href="/case-studies/">See all 16 case studies</a></p>
+        <div class="filters cs-links" aria-label="Other systems"><a class="chip" href="/services/copilot-studio/" data-d="ai"><svg class="i"><use href="#i-bot"/></svg>Copilot Studio</a><a class="chip" href="/services/uipath-rpa/" data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath RPA</a><a class="chip" href="/services/api-integration/" data-d="api"><svg class="i"><use href="#i-plug"/></svg>APIs &amp; integration</a><a class="chip" href="/services/azure/" data-d="az"><svg class="i"><use href="#i-cloud"/></svg>Azure</a><a class="chip" href="/services/data-sql/" data-d="data"><svg class="i"><use href="#i-db"/></svg>Data &amp; SQL</a><a class="chip" href="/services/document-processing/" data-d="del"><svg class="i"><use href="#i-scan"/></svg>Document AI</a></div>
       </div>
     </section>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Power Automate Consultant", "description": "Freelance Power Automate consultant in the UK. Cloud and desktop flows for Outlook, SharePoint, Teams and Excel, built properly with solutions and pipelines.", "areaServed": "GB", "url": "https://techtonicflow.co.uk/services/power-automate/", "provider": {"@type": "ProfessionalService", "name": "TechTonicFlow", "url": "https://techtonicflow.co.uk/"}}</script>
@@ -186,7 +211,7 @@
     <div class="wrap foot-inner">
       <img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56">
       <div class="foot-links">
-        <a href="/services/copilot-studio/">Copilot Studio</a><a href="/services/power-automate/">Power Automate</a><a href="/services/uipath-rpa/">UiPath RPA</a><a href="/services/api-integration/">API integration</a><a href="/services/document-processing/">Document processing</a>
+        <a href="/services/copilot-studio/">Copilot Studio</a><a href="/services/power-automate/">Power Automate</a><a href="/services/uipath-rpa/">UiPath RPA</a><a href="/services/api-integration/">APIs &amp; integration</a><a href="/services/azure/">Azure</a><a href="/services/data-sql/">Data &amp; SQL</a><a href="/services/document-processing/">Document AI</a>
         <a href="/case-studies/">Case studies</a>
         <a href="mailto:stephen@techtonicflow.com">stephen@techtonicflow.com</a>
       </div>

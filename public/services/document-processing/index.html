@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/assets/site.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://techtonicflow.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://techtonicflow.co.uk/#capabilities"}, {"@type": "ListItem", "position": 3, "name": "Document processing", "item": "https://techtonicflow.co.uk/services/document-processing/"}]}</script>
+  <link rel="stylesheet" href="/assets/site.css?v=e08344c7">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://techtonicflow.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://techtonicflow.co.uk/#services"}, {"@type": "ListItem", "position": 3, "name": "Document AI", "item": "https://techtonicflow.co.uk/services/document-processing/"}]}</script>
 </head>
 <body class="sub">
   <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -64,9 +64,9 @@
     <div class="wrap top-inner">
       <a class="brand" href="/" aria-label="TechTonicFlow home"><img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56"></a>
       <nav aria-label="Main">
-        <a href="/#capabilities">Capabilities</a>
+        <a href="/#services">Services</a>
         <a href="/case-studies/">Case studies</a>
-        <a href="/#process">Process</a>
+        <a href="/#process">Lifecycle</a>
         <a class="nav-cta" href="/#contact"><svg class="i"><use href="#i-send"/></svg>Start a project</a>
       </nav>
     </div>
@@ -75,62 +75,80 @@
   <main id="main">
     <section class="page-hero" data-d="del">
       <div class="wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/#capabilities">Services</a> <span>/</span> <span aria-current="page">Document processing</span></nav>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/#services">Services</a> <span>/</span> <span aria-current="page">Document AI</span></nav>
         <p class="kicker">AI Document Processing</p>
         <h1>Documents read for you, checked properly</h1>
-        <p class="lede">I automate the reading of PDFs, forms, letters and recordings with AI Builder, Azure AI and UiPath, with validation and a human check for anything uncertain.</p>
+        <p class="lede">PDFs, forms, letters and recordings read automatically with AI Builder, Azure AI and UiPath, with validation and a human check for anything uncertain.</p>
+        <div class="subnav"><a href="#benefits">Benefits</a><a href="#skills">Skills</a><a href="#case-studies">Case studies (3)</a></div>
       </div>
     </section>
-    <section class="svc-points">
+    <section id="benefits" class="svc-sec" data-d="del">
       <div class="wrap">
-        <header class="sec-head"><h2>What I build</h2><p>Designed, built, tested and supported into production by one person, so nothing gets lost between teams.</p></header>
-        <div class="cap-grid">
-          <article class="cap" data-d="del"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Forms and PDFs</h3><p>Every field extracted into a consistent structure, including tick boxes and missing values.</p></article>
-          <article class="cap" data-d="del"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Judgement, not just extraction</h3><p>AI that assesses a document against your rules and explains any rejection.</p></article>
-          <article class="cap" data-d="del"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Audio and video too</h3><p>Recordings transcribed and summarised with Azure AI Speech and Vision.</p></article>
-          <article class="cap" data-d="del"><span class="ico"><svg class="i"><use href="#i-check"/></svg></span><h3>Straight into your systems</h3><p>Results written to SharePoint, SQL or your line-of-business apps automatically.</p></article>
+        <h2>What you get</h2>
+        <ul class="benefits">
+            <li><svg class="i"><use href="#i-check"/></svg><span>No more re-typing PDFs, forms and emails</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Every document checked against your rules the same way</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>People only review what the AI is unsure about</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Results flow straight into your systems</span></li>
+        </ul>
+      </div>
+    </section>
+    <section id="skills" class="svc-sec">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+          <article class="skill" data-d="ai"><span class="ico"><svg class="i"><use href="#i-scan"/></svg></span><div><h3>AI Builder and document processing</h3><p>Invoices, receipts, IDs and custom forms read automatically, with confidence checks and a human review step for anything uncertain.</p><ul class="tags"><li>Prebuilt models</li><li>Custom models</li><li>Prompts</li></ul></div></article>
+          <article class="skill" data-d="ui"><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span><div><h3>Document Understanding</h3><p>PDFs, scans and forms classified and extracted, with validation for low-confidence fields before anything is posted.</p><ul class="tags"><li>Classification</li><li>Extraction</li><li>Validation</li></ul></div></article>
+          <article class="skill" data-d="ai"><span class="ico"><svg class="i"><use href="#i-sparkle"/></svg></span><div><h3>Generative AI inside workflows</h3><p>Azure OpenAI and AI Builder prompts to classify emails, summarise cases, draft replies and pull structured data from free text.</p><ul class="tags"><li>Azure OpenAI</li><li>Classification</li><li>Summaries</li></ul></div></article>
         </div>
       </div>
     </section>
-    <section class="cs-list">
+    <section id="case-studies" class="svc-sec">
       <div class="wrap">
-        <header class="sec-head"><h2>Related case studies</h2><p>Projects where this was part of the solution. <a href="/case-studies/">See all 16 case studies</a>.</p></header>
-        <div class="cs-grid">
-        <article class="cap cs" id="loa-validation-agent" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-doc"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h3>Letter of Authority validation agent</h3>
-          <dl>
-            <dt>The problem</dt><dd>Third parties send Letters of Authority to act on customer accounts, and each one had to be read and checked by hand before access was granted.</dd>
-            <dt>What I built</dt><dd>A Copilot Studio agent, called from a UiPath robot, that reads the PDF, checks the names against the account, finds the authorisation wording and signature, and returns structured JSON: pass or fail, who is authorised, for which company, and the start and end dates, with a reason for any rejection.</dd>
-            <dt>The result</dt><dd>Letters are checked the same way every time, and only genuine exceptions reach a person.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>UiPath</li><li>Structured JSON output</li><li>Document AI</li></ul>
-        </article>
-        <article class="cap cs" id="recording-activity-log" data-d="az">
-          <span class="ico"><svg class="i"><use href="#i-cloud"/></svg></span>
-          <p class="cs-sector">Security services company</p>
-          <h3>Call and screen recordings turned into a searchable activity log</h3>
-          <dl>
-            <dt>The problem</dt><dd>The client recorded calls and screen activity but had no practical way to review what had happened across a working day.</dd>
-            <dt>What I built</dt><dd>A pipeline that picks up recordings as they land in OneDrive, moves them to SharePoint, splits them into 30-minute chunks, transcribes them with Azure AI Speech and writes the results to a SQL database. A second phase used Azure AI Vision to turn screen recordings into a timestamped activity log.</dd>
-            <dt>The result</dt><dd>Hours of recordings become a structured, searchable record of the day.</dd>
-          </dl>
-          <ul class="tags"><li>Power Automate</li><li>Azure AI Speech</li><li>Azure AI Vision</li><li>Azure Functions</li><li>Azure SQL</li></ul>
-        </article>
-        <article class="cap cs" id="form-data-extraction" data-d="del">
-          <span class="ico"><svg class="i"><use href="#i-scan"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h3>Move-in form extraction with AI Builder and UiPath</h3>
-          <dl>
-            <dt>The problem</dt><dd>Customer move-in forms arrived as PDFs and every field, including tick boxes, had to be re-typed.</dd>
-            <dt>What I built</dt><dd>An AI Builder prompt in Power Automate extracts every text field into a consistent structure, returning empty values where a field is missing, while UiPath&#x27;s native PDF activities read the tick-box answers. The combined result is written to a SharePoint list for processing.</dd>
-            <dt>The result</dt><dd>Forms are captured completely and consistently, ready for the next step without re-keying.</dd>
-          </dl>
-          <ul class="tags"><li>AI Builder</li><li>Power Automate</li><li>UiPath</li><li>SharePoint</li></ul>
-        </article>
+        <h2>Case studies</h2>
+        <div class="case-grid">
+          <article class="case" id="loa-validation-agent" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span><span class="case-sector">Compliance</span></div>
+            <h3>Letter of Authority validation agent</h3>
+            <p class="case-out">Letters are checked the same way every time, and only genuine exceptions reach a person.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>UiPath</li><li>Structured JSON output</li><li>Document AI</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Third parties send Letters of Authority to act on customer accounts, and each one had to be read and checked by hand before access was granted.</p>
+                <h4>What I built</h4><p>A Copilot Studio agent, called from a UiPath robot, that reads the PDF, checks the names against the account, finds the authorisation wording and signature, and returns structured JSON: pass or fail, who is authorised, for which company, and the start and end dates, with a reason for any rejection.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="recording-activity-log" data-d="az">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-cloud"/></svg></span><span class="case-sector">Security services company</span></div>
+            <h3>Call and screen recordings turned into a searchable activity log</h3>
+            <p class="case-out">Hours of recordings become a structured, searchable record of the day.</p>
+            <ul class="tags"><li>Power Automate</li><li>Azure AI Speech</li><li>Azure AI Vision</li><li>Azure Functions</li><li>Azure SQL</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>The client recorded calls and screen activity but had no practical way to review what had happened across a working day.</p>
+                <h4>What I built</h4><p>A pipeline that picks up recordings as they land in OneDrive, moves them to SharePoint, splits them into 30-minute chunks, transcribes them with Azure AI Speech and writes the results to a SQL database. A second phase used Azure AI Vision to turn screen recordings into a timestamped activity log.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="form-data-extraction" data-d="del">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-scan"/></svg></span><span class="case-sector">Customer onboarding</span></div>
+            <h3>Onboarding form extraction with AI Builder and UiPath</h3>
+            <p class="case-out">Forms are captured completely and consistently, ready for the next step without re-keying.</p>
+            <ul class="tags"><li>AI Builder</li><li>Power Automate</li><li>UiPath</li><li>SharePoint</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Customer onboarding forms arrived as PDFs and every field, including tick boxes, had to be re-typed.</p>
+                <h4>What I built</h4><p>An AI Builder prompt in Power Automate extracts every text field into a consistent structure, returning empty values where a field is missing, while UiPath&#x27;s native PDF activities read the tick-box answers. The combined result is written to a SharePoint list for processing.</p>
+              </div>
+            </details>
+          </article>
         </div>
-        <div class="filters cs-links" aria-label="Other services"><a class="chip" href="/services/copilot-studio/" data-d="ai"><svg class="i"><use href="#i-bot"/></svg>Copilot Studio</a><a class="chip" href="/services/power-automate/" data-d="pp"><svg class="i"><use href="#i-zap"/></svg>Power Automate</a><a class="chip" href="/services/uipath-rpa/" data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath RPA</a><a class="chip" href="/services/api-integration/" data-d="api"><svg class="i"><use href="#i-plug"/></svg>API integration</a></div>
+        <p class="svc-more"><a href="/case-studies/">See all 16 case studies</a></p>
+        <div class="filters cs-links" aria-label="Other systems"><a class="chip" href="/services/copilot-studio/" data-d="ai"><svg class="i"><use href="#i-bot"/></svg>Copilot Studio</a><a class="chip" href="/services/power-automate/" data-d="pp"><svg class="i"><use href="#i-zap"/></svg>Power Automate</a><a class="chip" href="/services/uipath-rpa/" data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath RPA</a><a class="chip" href="/services/api-integration/" data-d="api"><svg class="i"><use href="#i-plug"/></svg>APIs &amp; integration</a><a class="chip" href="/services/azure/" data-d="az"><svg class="i"><use href="#i-cloud"/></svg>Azure</a><a class="chip" href="/services/data-sql/" data-d="data"><svg class="i"><use href="#i-db"/></svg>Data &amp; SQL</a></div>
       </div>
     </section>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "AI Document Processing", "description": "AI document processing in the UK. Invoices, forms, letters and recordings read automatically with AI Builder, Azure AI and UiPath, with human checks where needed.", "areaServed": "GB", "url": "https://techtonicflow.co.uk/services/document-processing/", "provider": {"@type": "ProfessionalService", "name": "TechTonicFlow", "url": "https://techtonicflow.co.uk/"}}</script>
@@ -153,7 +171,7 @@
     <div class="wrap foot-inner">
       <img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56">
       <div class="foot-links">
-        <a href="/services/copilot-studio/">Copilot Studio</a><a href="/services/power-automate/">Power Automate</a><a href="/services/uipath-rpa/">UiPath RPA</a><a href="/services/api-integration/">API integration</a><a href="/services/document-processing/">Document processing</a>
+        <a href="/services/copilot-studio/">Copilot Studio</a><a href="/services/power-automate/">Power Automate</a><a href="/services/uipath-rpa/">UiPath RPA</a><a href="/services/api-integration/">APIs &amp; integration</a><a href="/services/azure/">Azure</a><a href="/services/data-sql/">Data &amp; SQL</a><a href="/services/document-processing/">Document AI</a>
         <a href="/case-studies/">Case studies</a>
         <a href="mailto:stephen@techtonicflow.com">stephen@techtonicflow.com</a>
       </div>

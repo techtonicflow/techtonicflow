@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=e08344c7">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://techtonicflow.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Case studies", "item": "https://techtonicflow.co.uk/case-studies/"}]}</script>
 </head>
 <body class="sub">
@@ -64,9 +64,9 @@
     <div class="wrap top-inner">
       <a class="brand" href="/" aria-label="TechTonicFlow home"><img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56"></a>
       <nav aria-label="Main">
-        <a href="/#capabilities">Capabilities</a>
+        <a href="/#services">Services</a>
         <a href="/case-studies/">Case studies</a>
-        <a href="/#process">Process</a>
+        <a href="/#process">Lifecycle</a>
         <a class="nav-cta" href="/#contact"><svg class="i"><use href="#i-send"/></svg>Start a project</a>
       </nav>
     </div>
@@ -78,189 +78,221 @@
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Case studies</span></nav>
         <p class="kicker">Case studies</p>
         <h1>Automations I&#x27;ve designed, built and supported</h1>
-        <p class="lede">16 real projects across utilities, executive search and security services. Client names and identifying details are left out; the problems and the solutions are real.</p>
+        <p class="lede">16 real projects across finance, customer service, compliance, sales and research. Client names and identifying details are left out; the problems and the solutions are real.</p>
       </div>
     </section>
     <section class="cs-list">
       <div class="wrap">
-        <div class="filters cs-links" aria-label="Browse by service"><a class="chip" href="/services/copilot-studio/" data-d="ai"><svg class="i"><use href="#i-bot"/></svg>Copilot Studio</a><a class="chip" href="/services/power-automate/" data-d="pp"><svg class="i"><use href="#i-zap"/></svg>Power Automate</a><a class="chip" href="/services/uipath-rpa/" data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath RPA</a><a class="chip" href="/services/api-integration/" data-d="api"><svg class="i"><use href="#i-plug"/></svg>API integration</a><a class="chip" href="/services/document-processing/" data-d="del"><svg class="i"><use href="#i-scan"/></svg>Document processing</a></div>
-        <div class="cs-grid">
-        <article class="cap cs" id="quote-to-contract" data-d="api">
-          <span class="ico"><svg class="i"><use href="#i-layers"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Quote-to-contract platform connected to the CRM</h2>
-          <dl>
-            <dt>The problem</dt><dd>Sales quotes were built by hand, re-keyed into the CRM and chased through to signed contract, with company and credit checks done in separate systems.</dd>
-            <dt>What I built</dt><dd>An internal web app where staff pick an existing CRM opportunity, run company and credit checks, price the quote and publish it straight back to the CRM. Signed contracts are sent from approved e-signature templates through the API, with safeguards so a contract can never be sent twice.</dd>
-            <dt>The result</dt><dd>One screen from opportunity to signed contract, with the CRM and contract status always in step.</dd>
-          </dl>
-          <ul class="tags"><li>C# / .NET web app</li><li>CRM REST API</li><li>E-signature API</li><li>Credit reference API</li><li>Azure</li></ul>
-        </article>
-        <article class="cap cs" id="credit-decision-agent" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-shield"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Automated credit decisions inside the quoting agent</h2>
-          <dl>
-            <dt>The problem</dt><dd>Every new business customer needed a credit check before a quote, and deciding whether to quote, decline or ask for a security deposit was a manual judgement.</dd>
-            <dt>What I built</dt><dd>A credit check flow built on a credit reference agency&#x27;s API (token, business search, then the limited-company or sole-trader report), exposed as a tool to a Copilot Studio quoting agent. It returns a single clear result: pass, deposit required with the amount, or fail.</dd>
-            <dt>The result</dt><dd>Consistent, instant credit decisions applied to every quote, with the reasoning logged.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>Power Automate</li><li>REST API</li><li>MCP</li></ul>
-        </article>
-        <article class="cap cs" id="payee-verification" data-d="az">
-          <span class="ico"><svg class="i"><use href="#i-key"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Bank account verification web app on Azure</h2>
-          <dl>
-            <dt>The problem</dt><dd>Refunds and direct debit changes relied on bank details customers had typed in, with no check that the account name actually matched.</dd>
-            <dt>What I built</dt><dd>A production Azure web app that runs Confirmation of Payee checks against a UK bank&#x27;s API over mutual TLS, applies fuzzy name matching to handle close matches, and for refund requests captures the extra details and hands them to a Power Automate flow for processing.</dd>
-            <dt>The result</dt><dd>Bank details are verified before money moves, cutting the risk of misdirected payments.</dd>
-          </dl>
-          <ul class="tags"><li>Azure App Service</li><li>C# / .NET</li><li>mTLS</li><li>Fuzzy matching</li><li>Power Automate</li></ul>
-        </article>
-        <article class="cap cs" id="loa-validation-agent" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-doc"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Letter of Authority validation agent</h2>
-          <dl>
-            <dt>The problem</dt><dd>Third parties send Letters of Authority to act on customer accounts, and each one had to be read and checked by hand before access was granted.</dd>
-            <dt>What I built</dt><dd>A Copilot Studio agent, called from a UiPath robot, that reads the PDF, checks the names against the account, finds the authorisation wording and signature, and returns structured JSON: pass or fail, who is authorised, for which company, and the start and end dates, with a reason for any rejection.</dd>
-            <dt>The result</dt><dd>Letters are checked the same way every time, and only genuine exceptions reach a person.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>UiPath</li><li>Structured JSON output</li><li>Document AI</li></ul>
-        </article>
-        <article class="cap cs" id="broker-due-diligence" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-search"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Broker due diligence agent with a scored assessment</h2>
-          <dl>
-            <dt>The problem</dt><dd>New third-party brokers had to be vetted before the business would work with them, which meant manual web research and Companies House checks.</dd>
-            <dt>What I built</dt><dd>A web-searching Copilot Studio agent that confirms the company name and number match the register, checks mandatory criteria, reviews the website and financial signals, and returns a pass or fail for each criterion and an overall score out of 100, ready to drop into a flow.</dd>
-            <dt>The result</dt><dd>A repeatable, evidence-backed vetting report for each broker in minutes rather than hours.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>Web search</li><li>Companies House data</li><li>Power Automate</li></ul>
-        </article>
-        <article class="cap cs" id="executive-search-research" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-users"/></svg></span>
-          <p class="cs-sector">Executive search firm</p>
-          <h2>Multi-agent research pipeline for executive search briefs</h2>
-          <dl>
-            <dt>The problem</dt><dd>Consultants spent hours researching each new search: the hiring company, its competitors and the people involved, then building a branded briefing deck by hand.</dd>
-            <dt>What I built</dt><dd>A chain of AI agents triggered by an incoming email. One classifies the request (job description, brief, proposal or status report, including several at once), one extracts the role details from the email and attachments, others identify competitors by country, research executive profiles and pick logos and images. Power Automate then fills the slide templates and merges them in the right order into one deck.</dd>
-            <dt>The result</dt><dd>A first-draft client briefing deck assembled automatically from a single email.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>AI Builder</li><li>Power Automate</li><li>PowerPoint automation</li><li>SharePoint</li></ul>
-        </article>
-        <article class="cap cs" id="recording-activity-log" data-d="az">
-          <span class="ico"><svg class="i"><use href="#i-cloud"/></svg></span>
-          <p class="cs-sector">Security services company</p>
-          <h2>Call and screen recordings turned into a searchable activity log</h2>
-          <dl>
-            <dt>The problem</dt><dd>The client recorded calls and screen activity but had no practical way to review what had happened across a working day.</dd>
-            <dt>What I built</dt><dd>A pipeline that picks up recordings as they land in OneDrive, moves them to SharePoint, splits them into 30-minute chunks, transcribes them with Azure AI Speech and writes the results to a SQL database. A second phase used Azure AI Vision to turn screen recordings into a timestamped activity log.</dd>
-            <dt>The result</dt><dd>Hours of recordings become a structured, searchable record of the day.</dd>
-          </dl>
-          <ul class="tags"><li>Power Automate</li><li>Azure AI Speech</li><li>Azure AI Vision</li><li>Azure Functions</li><li>Azure SQL</li></ul>
-        </article>
-        <article class="cap cs" id="advisor-helper-agent" data-d="ai">
-          <span class="ico"><svg class="i"><use href="#i-chat"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Customer service advisor assistant</h2>
-          <dl>
-            <dt>The problem</dt><dd>Advisors switched between several billing system screens to answer a single customer question.</dd>
-            <dt>What I built</dt><dd>A Copilot Studio agent that asks for the account number with an adaptive card, calls the billing system&#x27;s APIs in the background and then answers advisors&#x27; questions about that account in plain English. A companion knowledge agent answers process questions from the internal user guides and links to the source document.</dd>
-            <dt>The result</dt><dd>Advisors get answers in one conversation instead of navigating multiple systems.</dd>
-          </dl>
-          <ul class="tags"><li>Copilot Studio</li><li>Adaptive Cards</li><li>REST APIs</li><li>SharePoint knowledge</li></ul>
-        </article>
-        <article class="cap cs" id="phishing-check-agent" data-d="pp">
-          <span class="ico"><svg class="i"><use href="#i-mail"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Automated checks for phishing alerts</h2>
-          <dl>
-            <dt>The problem</dt><dd>Security alerts about targeted phishing emails each needed someone to look up whether the sender was a genuine customer and reply.</dd>
-            <dt>What I built</dt><dd>A flow that reads each alert from a shared mailbox, uses an AI extraction agent to pull out the email address and account number, checks them against the billing system&#x27;s APIs and sends a formatted reply confirming whether the address belongs to the account.</dd>
-            <dt>The result</dt><dd>Alerts are answered within minutes, with no manual lookups.</dd>
-          </dl>
-          <ul class="tags"><li>Power Automate</li><li>Copilot Studio</li><li>REST APIs</li><li>Outlook</li></ul>
-        </article>
-        <article class="cap cs" id="direct-debit-automation" data-d="ui">
-          <span class="ico"><svg class="i"><use href="#i-loop"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Direct debit set-up and changes through the billing APIs</h2>
-          <dl>
-            <dt>The problem</dt><dd>Direct debit changes were keyed into the billing system one account at a time.</dd>
-            <dt>What I built</dt><dd>A UiPath process with C# Invoke Code that takes a batch of mandates and, for each account, gets the current arrangement, cancels it if needed and creates the new fixed or variable direct debit through the billing system&#x27;s APIs, writing a readable log line for every step.</dd>
-            <dt>The result</dt><dd>Batches of direct debits processed unattended, with a full audit trail per account.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath</li><li>C# Invoke Code</li><li>SOAP / REST APIs</li><li>Orchestrator</li></ul>
-        </article>
-        <article class="cap cs" id="refund-payment-matching" data-d="data">
-          <span class="ico"><svg class="i"><use href="#i-table"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Refund matching against bank payment files</h2>
-          <dl>
-            <dt>The problem</dt><dd>Refunds had to be matched against very large BACS payment files, hundreds of thousands of rows long and often with malformed lines.</dd>
-            <dt>What I built</dt><dd>A UiPath robot with a fast C# matching routine that reads the payment file defensively (handling rows with extra columns), finds each refund&#x27;s customer reference within the payment details and writes the matched payment information back for reconciliation.</dd>
-            <dt>The result</dt><dd>Reconciliation that used to take hours of spreadsheet work now runs in minutes.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath</li><li>C# Invoke Code</li><li>CSV processing</li><li>Azure file storage</li></ul>
-        </article>
-        <article class="cap cs" id="customer-record-updates" data-d="api">
-          <span class="ico"><svg class="i"><use href="#i-plug"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Customer record updates through SOAP APIs</h2>
-          <dl>
-            <dt>The problem</dt><dd>Requests to change customer names and contact roles arrived through a form and were updated manually in the billing system.</dd>
-            <dt>What I built</dt><dd>Form submissions trigger a flow that formats and validates the data, then UiPath calls the billing system&#x27;s SOAP APIs to fetch the account, identify the right contact role and update only the name fields, clearing or populating them exactly as required.</dd>
-            <dt>The result</dt><dd>Requests are applied accurately and consistently, with nothing else on the record touched.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath</li><li>Power Automate</li><li>SOAP APIs</li><li>C#</li><li>Microsoft Forms</li></ul>
-        </article>
-        <article class="cap cs" id="robot-operations-dashboard" data-d="ui">
-          <span class="ico"><svg class="i"><use href="#i-chart"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Robot operations dashboard and alerting</h2>
-          <dl>
-            <dt>The problem</dt><dd>There was no single view of which robots had run, failed or overrun across all Orchestrator folders.</dd>
-            <dt>What I built</dt><dd>A scheduled flow that calls the Orchestrator API for every folder, collects the jobs from the last 12 hours and writes them to a SharePoint list dashboard, alongside adaptive-card alerts in Teams when a shared mailbox receives delivery failures.</dd>
-            <dt>The result</dt><dd>The team sees robot health at a glance and hears about problems before users do.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath Orchestrator API</li><li>Power Automate</li><li>SharePoint</li><li>Teams adaptive cards</li></ul>
-        </article>
-        <article class="cap cs" id="high-volume-batches" data-d="ui">
-          <span class="ico"><svg class="i"><use href="#i-queue"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>High-volume customer processing in scheduled batches</h2>
-          <dl>
-            <dt>The problem</dt><dd>A one-off project needed tens of thousands of customer accounts processed without overloading downstream systems or the team handling exceptions.</dd>
-            <dt>What I built</dt><dd>A UiPath dispatcher that splits the data into batches of 100 and adds them to an Orchestrator queue with staggered postpone times, so performer robots work through them steadily across the day, with full exception handling and reporting on each item.</dd>
-            <dt>The result</dt><dd>A large back-office exercise delivered by robots on a controlled, predictable schedule.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath REFramework</li><li>Orchestrator queues</li><li>C#</li><li>SQL</li></ul>
-        </article>
-        <article class="cap cs" id="secure-data-feeds" data-d="api">
-          <span class="ico"><svg class="i"><use href="#i-server"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Secure data feeds: meter reads and insolvency monitoring</h2>
-          <dl>
-            <dt>The problem</dt><dd>Key data sat behind certificate-secured APIs and public registers, and was being downloaded and checked by hand.</dd>
-            <dt>What I built</dt><dd>A UiPath process that authenticates with a client certificate (mTLS), downloads meter read data into files and keeps a manifest so nothing is fetched twice. A second integration listens to the Companies House streaming API so changes such as insolvencies are picked up as they happen.</dd>
-            <dt>The result</dt><dd>Reliable, hands-off data feeds instead of manual downloads and spot checks.</dd>
-          </dl>
-          <ul class="tags"><li>UiPath</li><li>C#</li><li>mTLS</li><li>Streaming API</li><li>REST</li></ul>
-        </article>
-        <article class="cap cs" id="form-data-extraction" data-d="del">
-          <span class="ico"><svg class="i"><use href="#i-scan"/></svg></span>
-          <p class="cs-sector">Utilities supplier</p>
-          <h2>Move-in form extraction with AI Builder and UiPath</h2>
-          <dl>
-            <dt>The problem</dt><dd>Customer move-in forms arrived as PDFs and every field, including tick boxes, had to be re-typed.</dd>
-            <dt>What I built</dt><dd>An AI Builder prompt in Power Automate extracts every text field into a consistent structure, returning empty values where a field is missing, while UiPath&#x27;s native PDF activities read the tick-box answers. The combined result is written to a SharePoint list for processing.</dd>
-            <dt>The result</dt><dd>Forms are captured completely and consistently, ready for the next step without re-keying.</dd>
-          </dl>
-          <ul class="tags"><li>AI Builder</li><li>Power Automate</li><li>UiPath</li><li>SharePoint</li></ul>
-        </article>
+        <div class="filters cs-links" aria-label="Browse by system"><a class="chip" href="/services/copilot-studio/" data-d="ai"><svg class="i"><use href="#i-bot"/></svg>Copilot Studio</a><a class="chip" href="/services/power-automate/" data-d="pp"><svg class="i"><use href="#i-zap"/></svg>Power Automate</a><a class="chip" href="/services/uipath-rpa/" data-d="ui"><svg class="i"><use href="#i-pointer"/></svg>UiPath RPA</a><a class="chip" href="/services/api-integration/" data-d="api"><svg class="i"><use href="#i-plug"/></svg>APIs &amp; integration</a><a class="chip" href="/services/azure/" data-d="az"><svg class="i"><use href="#i-cloud"/></svg>Azure</a><a class="chip" href="/services/data-sql/" data-d="data"><svg class="i"><use href="#i-db"/></svg>Data &amp; SQL</a><a class="chip" href="/services/document-processing/" data-d="del"><svg class="i"><use href="#i-scan"/></svg>Document AI</a></div>
+        <div class="case-grid">
+          <article class="case" id="quote-to-contract" data-d="api">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-layers"/></svg></span><span class="case-sector">Sales operations</span></div>
+            <h2>Quote-to-contract platform connected to the CRM</h2>
+            <p class="case-out">One screen from opportunity to signed contract, with the CRM and contract status always in step.</p>
+            <ul class="tags"><li>C# / .NET web app</li><li>CRM REST API</li><li>E-signature API</li><li>Credit reference API</li><li>Azure</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Sales quotes were built by hand, re-keyed into the CRM and chased through to signed contract, with company and credit checks done in separate systems.</p>
+                <h4>What I built</h4><p>An internal web app where staff pick an existing CRM opportunity, run company and credit checks, price the quote and publish it straight back to the CRM. Signed contracts are sent from approved e-signature templates through the API, with safeguards so a contract can never be sent twice.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="credit-decision-agent" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-shield"/></svg></span><span class="case-sector">Credit risk</span></div>
+            <h2>Automated credit decisions inside the quoting agent</h2>
+            <p class="case-out">Consistent, instant credit decisions applied to every quote, with the reasoning logged.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>Power Automate</li><li>REST API</li><li>MCP</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Every new business customer needed a credit check before a quote, and deciding whether to quote, decline or ask for a security deposit was a manual judgement.</p>
+                <h4>What I built</h4><p>A credit check flow built on a credit reference agency&#x27;s API (token, business search, then the limited-company or sole-trader report), exposed as a tool to a Copilot Studio quoting agent. It returns a single clear result: pass, deposit required with the amount, or fail.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="payee-verification" data-d="az">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-key"/></svg></span><span class="case-sector">Finance operations</span></div>
+            <h2>Bank account verification web app on Azure</h2>
+            <p class="case-out">Bank details are verified before money moves, cutting the risk of misdirected payments.</p>
+            <ul class="tags"><li>Azure App Service</li><li>C# / .NET</li><li>mTLS</li><li>Fuzzy matching</li><li>Power Automate</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Refunds and direct debit changes relied on bank details customers had typed in, with no check that the account name actually matched.</p>
+                <h4>What I built</h4><p>A production Azure web app that runs Confirmation of Payee checks against a UK bank&#x27;s API over mutual TLS, applies fuzzy name matching to handle close matches, and for refund requests captures the extra details and hands them to a Power Automate flow for processing.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="loa-validation-agent" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span><span class="case-sector">Compliance</span></div>
+            <h2>Letter of Authority validation agent</h2>
+            <p class="case-out">Letters are checked the same way every time, and only genuine exceptions reach a person.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>UiPath</li><li>Structured JSON output</li><li>Document AI</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Third parties send Letters of Authority to act on customer accounts, and each one had to be read and checked by hand before access was granted.</p>
+                <h4>What I built</h4><p>A Copilot Studio agent, called from a UiPath robot, that reads the PDF, checks the names against the account, finds the authorisation wording and signature, and returns structured JSON: pass or fail, who is authorised, for which company, and the start and end dates, with a reason for any rejection.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="broker-due-diligence" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-search"/></svg></span><span class="case-sector">Compliance</span></div>
+            <h2>Broker due diligence agent with a scored assessment</h2>
+            <p class="case-out">A repeatable, evidence-backed vetting report for each broker in minutes rather than hours.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>Web search</li><li>Companies House data</li><li>Power Automate</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>New third-party brokers had to be vetted before the business would work with them, which meant manual web research and Companies House checks.</p>
+                <h4>What I built</h4><p>A web-searching Copilot Studio agent that confirms the company name and number match the register, checks mandatory criteria, reviews the website and financial signals, and returns a pass or fail for each criterion and an overall score out of 100, ready to drop into a flow.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="executive-search-research" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-users"/></svg></span><span class="case-sector">Executive search firm</span></div>
+            <h2>Multi-agent research pipeline for executive search briefs</h2>
+            <p class="case-out">A first-draft client briefing deck assembled automatically from a single email.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>AI Builder</li><li>Power Automate</li><li>PowerPoint automation</li><li>SharePoint</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Consultants spent hours researching each new search: the hiring company, its competitors and the people involved, then building a branded briefing deck by hand.</p>
+                <h4>What I built</h4><p>A chain of AI agents triggered by an incoming email. One classifies the request (job description, brief, proposal or status report, including several at once), one extracts the role details from the email and attachments, others identify competitors by country, research executive profiles and pick logos and images. Power Automate then fills the slide templates and merges them in the right order into one deck.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="recording-activity-log" data-d="az">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-cloud"/></svg></span><span class="case-sector">Security services company</span></div>
+            <h2>Call and screen recordings turned into a searchable activity log</h2>
+            <p class="case-out">Hours of recordings become a structured, searchable record of the day.</p>
+            <ul class="tags"><li>Power Automate</li><li>Azure AI Speech</li><li>Azure AI Vision</li><li>Azure Functions</li><li>Azure SQL</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>The client recorded calls and screen activity but had no practical way to review what had happened across a working day.</p>
+                <h4>What I built</h4><p>A pipeline that picks up recordings as they land in OneDrive, moves them to SharePoint, splits them into 30-minute chunks, transcribes them with Azure AI Speech and writes the results to a SQL database. A second phase used Azure AI Vision to turn screen recordings into a timestamped activity log.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="advisor-helper-agent" data-d="ai">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-chat"/></svg></span><span class="case-sector">Customer service</span></div>
+            <h2>Customer service advisor assistant</h2>
+            <p class="case-out">Advisors get answers in one conversation instead of navigating multiple systems.</p>
+            <ul class="tags"><li>Copilot Studio</li><li>Adaptive Cards</li><li>REST APIs</li><li>SharePoint knowledge</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Advisors switched between several billing system screens to answer a single customer question.</p>
+                <h4>What I built</h4><p>A Copilot Studio agent that asks for the account number with an adaptive card, calls the billing system&#x27;s APIs in the background and then answers advisors&#x27; questions about that account in plain English. A companion knowledge agent answers process questions from the internal user guides and links to the source document.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="phishing-check-agent" data-d="pp">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-mail"/></svg></span><span class="case-sector">IT security</span></div>
+            <h2>Automated checks for phishing alerts</h2>
+            <p class="case-out">Alerts are answered within minutes, with no manual lookups.</p>
+            <ul class="tags"><li>Power Automate</li><li>Copilot Studio</li><li>REST APIs</li><li>Outlook</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Security alerts about targeted phishing emails each needed someone to look up whether the sender was a genuine customer and reply.</p>
+                <h4>What I built</h4><p>A flow that reads each alert from a shared mailbox, uses an AI extraction agent to pull out the email address and account number, checks them against the billing system&#x27;s APIs and sends a formatted reply confirming whether the address belongs to the account.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="direct-debit-automation" data-d="ui">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-loop"/></svg></span><span class="case-sector">Finance operations</span></div>
+            <h2>Direct debit set-up and changes through the billing APIs</h2>
+            <p class="case-out">Batches of direct debits processed unattended, with a full audit trail per account.</p>
+            <ul class="tags"><li>UiPath</li><li>C# Invoke Code</li><li>SOAP / REST APIs</li><li>Orchestrator</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Direct debit changes were keyed into the billing system one account at a time.</p>
+                <h4>What I built</h4><p>A UiPath process with C# Invoke Code that takes a batch of mandates and, for each account, gets the current arrangement, cancels it if needed and creates the new fixed or variable direct debit through the billing system&#x27;s APIs, writing a readable log line for every step.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="refund-payment-matching" data-d="data">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-table"/></svg></span><span class="case-sector">Finance operations</span></div>
+            <h2>Refund matching against bank payment files</h2>
+            <p class="case-out">Reconciliation that used to take hours of spreadsheet work now runs in minutes.</p>
+            <ul class="tags"><li>UiPath</li><li>C# Invoke Code</li><li>CSV processing</li><li>Azure file storage</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Refunds had to be matched against very large BACS payment files, hundreds of thousands of rows long and often with malformed lines.</p>
+                <h4>What I built</h4><p>A UiPath robot with a fast C# matching routine that reads the payment file defensively (handling rows with extra columns), finds each refund&#x27;s customer reference within the payment details and writes the matched payment information back for reconciliation.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="customer-record-updates" data-d="api">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-plug"/></svg></span><span class="case-sector">Customer service</span></div>
+            <h2>Customer record updates through SOAP APIs</h2>
+            <p class="case-out">Requests are applied accurately and consistently, with nothing else on the record touched.</p>
+            <ul class="tags"><li>UiPath</li><li>Power Automate</li><li>SOAP APIs</li><li>C#</li><li>Microsoft Forms</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Requests to change customer names and contact roles arrived through a form and were updated manually in the billing system.</p>
+                <h4>What I built</h4><p>Form submissions trigger a flow that formats and validates the data, then UiPath calls the billing system&#x27;s SOAP APIs to fetch the account, identify the right contact role and update only the name fields, clearing or populating them exactly as required.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="robot-operations-dashboard" data-d="ui">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-chart"/></svg></span><span class="case-sector">Automation operations</span></div>
+            <h2>Robot operations dashboard and alerting</h2>
+            <p class="case-out">The team sees robot health at a glance and hears about problems before users do.</p>
+            <ul class="tags"><li>UiPath Orchestrator API</li><li>Power Automate</li><li>SharePoint</li><li>Teams adaptive cards</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>There was no single view of which robots had run, failed or overrun across all Orchestrator folders.</p>
+                <h4>What I built</h4><p>A scheduled flow that calls the Orchestrator API for every folder, collects the jobs from the last 12 hours and writes them to a SharePoint list dashboard, alongside adaptive-card alerts in Teams when a shared mailbox receives delivery failures.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="high-volume-batches" data-d="ui">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-queue"/></svg></span><span class="case-sector">Back-office operations</span></div>
+            <h2>High-volume customer processing in scheduled batches</h2>
+            <p class="case-out">A large back-office exercise delivered by robots on a controlled, predictable schedule.</p>
+            <ul class="tags"><li>UiPath REFramework</li><li>Orchestrator queues</li><li>C#</li><li>SQL</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>A one-off project needed tens of thousands of customer accounts processed without overloading downstream systems or the team handling exceptions.</p>
+                <h4>What I built</h4><p>A UiPath dispatcher that splits the data into batches of 100 and adds them to an Orchestrator queue with staggered postpone times, so performer robots work through them steadily across the day, with full exception handling and reporting on each item.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="secure-data-feeds" data-d="api">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-server"/></svg></span><span class="case-sector">Data operations</span></div>
+            <h2>Secure data feeds and insolvency monitoring</h2>
+            <p class="case-out">Reliable, hands-off data feeds instead of manual downloads and spot checks.</p>
+            <ul class="tags"><li>UiPath</li><li>C#</li><li>mTLS</li><li>Streaming API</li><li>REST</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Key data sat behind certificate-secured APIs and public registers, and was being downloaded and checked by hand.</p>
+                <h4>What I built</h4><p>A UiPath process that authenticates with a client certificate (mTLS), downloads operational data into files and keeps a manifest so nothing is fetched twice. A second integration listens to the Companies House streaming API so changes such as insolvencies are picked up as they happen.</p>
+              </div>
+            </details>
+          </article>
+          <article class="case" id="form-data-extraction" data-d="del">
+            <div class="case-top"><span class="ico"><svg class="i"><use href="#i-scan"/></svg></span><span class="case-sector">Customer onboarding</span></div>
+            <h2>Onboarding form extraction with AI Builder and UiPath</h2>
+            <p class="case-out">Forms are captured completely and consistently, ready for the next step without re-keying.</p>
+            <ul class="tags"><li>AI Builder</li><li>Power Automate</li><li>UiPath</li><li>SharePoint</li></ul>
+            <details>
+              <summary>Read the case study</summary>
+              <div class="case-body">
+                <h4>The problem</h4><p>Customer onboarding forms arrived as PDFs and every field, including tick boxes, had to be re-typed.</p>
+                <h4>What I built</h4><p>An AI Builder prompt in Power Automate extracts every text field into a consistent structure, returning empty values where a field is missing, while UiPath&#x27;s native PDF activities read the tick-box answers. The combined result is written to a SharePoint list for processing.</p>
+              </div>
+            </details>
+          </article>
         </div>
       </div>
     </section>
@@ -283,7 +315,7 @@
     <div class="wrap foot-inner">
       <img src="/assets/logo.svg" alt="TechTonicFlow" width="177" height="56">
       <div class="foot-links">
-        <a href="/services/copilot-studio/">Copilot Studio</a><a href="/services/power-automate/">Power Automate</a><a href="/services/uipath-rpa/">UiPath RPA</a><a href="/services/api-integration/">API integration</a><a href="/services/document-processing/">Document processing</a>
+        <a href="/services/copilot-studio/">Copilot Studio</a><a href="/services/power-automate/">Power Automate</a><a href="/services/uipath-rpa/">UiPath RPA</a><a href="/services/api-integration/">APIs &amp; integration</a><a href="/services/azure/">Azure</a><a href="/services/data-sql/">Data &amp; SQL</a><a href="/services/document-processing/">Document AI</a>
         <a href="/case-studies/">Case studies</a>
         <a href="mailto:stephen@techtonicflow.com">stephen@techtonicflow.com</a>
       </div>

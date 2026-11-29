@@ -1,0 +1,343 @@
+[
+ {
+  "d": "ai",
+  "ico": "bot",
+  "title": "Copilot Studio agents in production",
+  "text": "Agents grounded in your SharePoint, Dataverse and websites, published to Teams, your intranet or Microsoft 365 Copilot, with authentication and analytics set up properly.",
+  "tags": [
+   "Teams",
+   "Generative answers",
+   "Topics",
+   "Analytics"
+  ]
+ },
+ {
+  "d": "ai",
+  "ico": "zap",
+  "title": "Agents that take action",
+  "text": "Agent flows and tools that let an agent raise tickets, update records, book leave or call any REST API, with hand-off to a person when it can't help.",
+  "tags": [
+   "Agent flows",
+   "Connectors",
+   "MCP",
+   "Human hand-off"
+  ]
+ },
+ {
+  "d": "ai",
+  "ico": "scan",
+  "title": "AI Builder and document processing",
+  "text": "Invoices, receipts, IDs and custom forms read automatically, with confidence checks and a human review step for anything uncertain.",
+  "tags": [
+   "Prebuilt models",
+   "Custom models",
+   "Prompts"
+  ]
+ },
+ {
+  "d": "ai",
+  "ico": "sparkle",
+  "title": "Generative AI inside workflows",
+  "text": "Azure OpenAI and AI Builder prompts to classify emails, summarise cases, draft replies and pull structured data from free text.",
+  "tags": [
+   "Azure OpenAI",
+   "Classification",
+   "Summaries"
+  ]
+ },
+ {
+  "d": "pp",
+  "ico": "flow",
+  "title": "Power Automate cloud flows",
+  "text": "Flows across Outlook, SharePoint, OneDrive, Teams, Planner, OneNote, Forms and Excel: triage mailboxes, run approvals, move files and keep lists in sync.",
+  "tags": [
+   "Outlook",
+   "SharePoint",
+   "Planner",
+   "Approvals"
+  ]
+ },
+ {
+  "d": "pp",
+  "ico": "pointer",
+  "title": "Power Automate Desktop",
+  "text": "Desktop flows for Windows apps and websites, attended or unattended, called from cloud flows and run on machine groups.",
+  "tags": [
+   "Desktop flows",
+   "Unattended",
+   "Machine groups"
+  ]
+ },
+ {
+  "d": "pp",
+  "ico": "layers",
+  "title": "Power Apps and Dataverse",
+  "text": "Canvas and model-driven apps as the front end to your automations, on Dataverse tables with proper security roles.",
+  "tags": [
+   "Canvas apps",
+   "Model-driven",
+   "Dataverse"
+  ]
+ },
+ {
+  "d": "pp",
+  "ico": "shield",
+  "title": "Governance and ALM",
+  "text": "Environments, solutions, connection references, environment variables, DLP policies and deployment pipelines, so what works in test also works in production.",
+  "tags": [
+   "Solutions",
+   "Pipelines",
+   "DLP",
+   "CoE kit"
+  ]
+ },
+ {
+  "d": "ui",
+  "ico": "queue",
+  "title": "REFramework and queues",
+  "text": "Dispatcher and performer processes on Orchestrator queues, with retries, business and system exception handling, and reporting on every item.",
+  "tags": [
+   "REFramework",
+   "Queues",
+   "Retries"
+  ]
+ },
+ {
+  "d": "ui",
+  "ico": "pointer",
+  "title": "UI automation that doesn't break",
+  "text": "Modern UI activities, object repositories and stable selectors for desktop apps, SAP, Citrix and remote desktops, with screenshots and logs whenever something fails.",
+  "tags": [
+   "Selectors",
+   "Object repository",
+   "SAP",
+   "Citrix"
+  ]
+ },
+ {
+  "d": "ui",
+  "ico": "globe",
+  "title": "Browser and portal automation",
+  "text": "Supplier portals, government sites and legacy web apps with no API: logging in, searching, downloading, uploading and filling in forms.",
+  "tags": [
+   "Chrome",
+   "Edge",
+   "Downloads",
+   "Form filling"
+  ]
+ },
+ {
+  "d": "ui",
+  "ico": "bot",
+  "title": "Agentic automation",
+  "text": "UiPath agents that reason over a case and decide the next step, working alongside robots and people through Action Center.",
+  "tags": [
+   "UiPath Agents",
+   "Maestro",
+   "Action Center"
+  ]
+ },
+ {
+  "d": "ui",
+  "ico": "doc",
+  "title": "Document Understanding",
+  "text": "PDFs, scans and forms classified and extracted, with validation for low-confidence fields before anything is posted.",
+  "tags": [
+   "Classification",
+   "Extraction",
+   "Validation"
+  ]
+ },
+ {
+  "d": "ui",
+  "ico": "gear",
+  "title": "Orchestrator and operations",
+  "text": "Assets, credentials, triggers, alerts and dashboards set up so robots run reliably without anyone watching them.",
+  "tags": [
+   "Triggers",
+   "Credentials",
+   "Alerts",
+   "Test Suite"
+  ]
+ },
+ {
+  "d": "api",
+  "ico": "plug",
+  "title": "REST APIs and webhooks",
+  "text": "Consuming and building APIs, with OAuth 2.0, API keys, paging, rate limits and retries handled so integrations keep working at volume.",
+  "tags": [
+   "OAuth 2.0",
+   "Webhooks",
+   "Paging",
+   "Retries"
+  ]
+ },
+ {
+  "d": "api",
+  "ico": "users",
+  "title": "Microsoft Graph API",
+  "text": "Users, groups, mailboxes, calendars, Teams, SharePoint sites and files through Graph, for anything the standard connectors can't do.",
+  "tags": [
+   "Graph",
+   "Entra ID",
+   "App registrations"
+  ]
+ },
+ {
+  "d": "api",
+  "ico": "wrench",
+  "title": "Custom connectors",
+  "text": "OpenAPI-based connectors so your own systems and third-party APIs appear in Power Automate and Copilot Studio like any built-in service.",
+  "tags": [
+   "OpenAPI",
+   "Power Platform",
+   "Auth"
+  ]
+ },
+ {
+  "d": "api",
+  "ico": "loop",
+  "title": "Third-party integration",
+  "text": "CRM, ITSM, HR and finance systems connected end to end, plus public data feeds such as the Companies House streaming API.",
+  "tags": [
+   "CRM",
+   "ITSM",
+   "Finance",
+   "Streaming"
+  ]
+ },
+ {
+  "d": "api",
+  "ico": "code",
+  "title": "Scripting and glue code",
+  "text": "PowerShell, Python, C# and JavaScript for the parts no low-code tool covers: data transforms, admin scripts and custom activities.",
+  "tags": [
+   "PowerShell",
+   "Python",
+   "C#",
+   "JavaScript"
+  ]
+ },
+ {
+  "d": "az",
+  "ico": "server",
+  "title": "Azure Web Apps",
+  "text": "Internal tools, APIs and dashboards hosted on Azure App Service, with deployment slots, custom domains and CI/CD.",
+  "tags": [
+   "App Service",
+   "Deployment slots",
+   "CI/CD"
+  ]
+ },
+ {
+  "d": "az",
+  "ico": "zap",
+  "title": "Azure Functions and Logic Apps",
+  "text": "Serverless code and enterprise workflows for when a flow hits its limits: heavy processing, long runs or high volume.",
+  "tags": [
+   "Functions",
+   "Logic Apps",
+   "Timers"
+  ]
+ },
+ {
+  "d": "az",
+  "ico": "queue",
+  "title": "Messaging and storage",
+  "text": "Service Bus queues, Blob Storage and Table Storage to decouple systems and keep work safe when something downstream is down.",
+  "tags": [
+   "Service Bus",
+   "Blob Storage",
+   "Event Grid"
+  ]
+ },
+ {
+  "d": "az",
+  "ico": "key",
+  "title": "Identity and secrets",
+  "text": "Entra ID app registrations, managed identities and Key Vault, so no passwords sit in flows, scripts or config files.",
+  "tags": [
+   "Entra ID",
+   "Managed identity",
+   "Key Vault"
+  ]
+ },
+ {
+  "d": "az",
+  "ico": "branch",
+  "title": "DevOps and deployment",
+  "text": "Azure DevOps and GitHub pipelines that build, test and deploy automations and Azure resources the same way every time.",
+  "tags": [
+   "Azure DevOps",
+   "GitHub Actions",
+   "Bicep"
+  ]
+ },
+ {
+  "d": "az",
+  "ico": "heart",
+  "title": "Monitoring and alerting",
+  "text": "Application Insights, Log Analytics and alerts so failures are spotted and fixed before your users notice them.",
+  "tags": [
+   "App Insights",
+   "Log Analytics",
+   "Alerts"
+  ]
+ },
+ {
+  "d": "data",
+  "ico": "db",
+  "title": "Azure SQL and SQL Server",
+  "text": "Schema design, stored procedures, views and indexing in SSMS, sized and secured for automations that write thousands of rows a day.",
+  "tags": [
+   "Azure SQL",
+   "SSMS",
+   "T-SQL",
+   "Stored procedures"
+  ]
+ },
+ {
+  "d": "data",
+  "ico": "flow",
+  "title": "Data pipelines",
+  "text": "Loading data from APIs, files and mailboxes into SQL with staging tables, incremental loads, validation and audit trails.",
+  "tags": [
+   "ETL",
+   "Data Factory",
+   "Incremental loads"
+  ]
+ },
+ {
+  "d": "data",
+  "ico": "table",
+  "title": "Excel and Power Query",
+  "text": "Messy spreadsheets cleaned, merged and refreshed automatically with Power Query and Office Scripts, with no manual copy and paste.",
+  "tags": [
+   "Power Query",
+   "Office Scripts",
+   "Excel"
+  ]
+ },
+ {
+  "d": "data",
+  "ico": "chart",
+  "title": "Reporting and Power BI",
+  "text": "Dashboards on top of your automation data showing volumes, exceptions, time saved and SLA performance.",
+  "tags": [
+   "Power BI",
+   "Dataflows",
+   "KPIs"
+  ]
+ },
+ {
+  "d": "data",
+  "ico": "check",
+  "title": "Reconciliation and data quality",
+  "text": "Automated checks that match records across systems, flag differences and keep an audit trail your finance and compliance teams can trust.",
+  "tags": [
+   "Matching",
+   "Validation",
+   "Audit trail"
+  ]
+ }
+]
