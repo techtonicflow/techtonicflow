@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "id": { "type": "string" },
+    "submittedAt": { "type": "string" },
+    "name": { "type": "string" },
+    "email": { "type": "string" },
+    "company": { "type": "string" },
+    "areas": { "type": "string" },
+    "timeline": { "type": "string" },
+    "estimate": { "type": "string" },
+    "message": { "type": "string" },
+    "source": { "type": "string" },
+    "country": { "type": "string" }
+  },
+  "required": ["id", "submittedAt", "name", "email", "message"]
+}

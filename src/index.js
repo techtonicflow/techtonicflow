@@ -64,23 +64,48 @@ async function handleContact(request, env) {
   if (data.message.length < 10) errors.message = "Tell me a little about what you want to automate (at least 10 characters).";
   if (Object.keys(errors).length) return json({ ok: false, error: "Check the highlighted fields.", fields: errors }, 422);
 
-  const upstream = await fetch(env.FORMSPREE_ENDPOINT, {
-    method: "POST",
-    headers: { "content-type": "application/json", accept: "application/json" },
-    body: JSON.stringify({
-      ...data,
-      _replyto: data.email,
-      _subject: `New project request from ${data.name}${data.company ? ` (${data.company})` : ""}`,
-      source: new URL(request.url).host,
-      country: request.cf?.country || "",
-    }),
-  }).catch(() => null);
+  // One flat record, ready to map to SharePoint list columns in Power Automate.
+  const record = {
+    id: crypto.randomUUID(),
+    submittedAt: new Date().toISOString(),
+    name: data.name,
+    email: data.email,
+    company: data.company,
+    areas: data.area,
+    timeline: data.timeline,
+    estimate: data.estimate,
+    message: data.message,
+    source: new URL(request.url).host,
+    country: request.cf?.country || "",
+  };
 
-  if (!upstream || !upstream.ok) {
-    console.error("Formspree forward failed", upstream?.status);
-    return json({ ok: false, error: "Your request didn't go through. Email stephen@techtonicflow.onmicrosoft.com instead." }, 502);
+  // 1. Power Automate flow (FLOW_URL is an encrypted Worker secret, never stored in the repo).
+  if (env.FLOW_URL) {
+    const flow = await fetch(env.FLOW_URL, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(record),
+    }).catch((e) => ({ ok: false, status: String(e) }));
+    if (flow.ok) return json({ ok: true, id: record.id });
+    console.error("Power Automate flow failed", flow.status);
   }
-  return json({ ok: true });
+
+  // 2. Backup: Formspree email, used only if the flow isn't set up or fails.
+  if (env.FORMSPREE_ENDPOINT) {
+    const fs = await fetch(env.FORMSPREE_ENDPOINT, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json" },
+      body: JSON.stringify({
+        ...record,
+        _replyto: record.email,
+        _subject: `New project request from ${record.name}${record.company ? ` (${record.company})` : ""}`,
+      }),
+    }).catch(() => null);
+    if (fs && fs.ok) return json({ ok: true, id: record.id });
+    console.error("Formspree forward failed", fs?.status);
+  }
+
+  return json({ ok: false, error: "Your request didn't go through. Email stephen@techtonicflow.onmicrosoft.com instead." }, 502);
 }
 
 export default {
