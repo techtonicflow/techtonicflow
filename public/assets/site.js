@@ -225,7 +225,7 @@
       } else {
         showErrors(data.fields);
         status.className = "status bad";
-        status.textContent = data.error || "Your request didn't go through. Email stephen@techtonicflow.onmicrosoft.com instead.";
+        status.textContent = data.error || "Your request didn't go through. Email stephen@techtonicflow.com instead.";
       }
     } catch {
       status.className = "status bad";

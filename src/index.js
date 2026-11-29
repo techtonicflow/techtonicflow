@@ -105,7 +105,7 @@ async function handleContact(request, env) {
     console.error("Formspree forward failed", fs?.status);
   }
 
-  return json({ ok: false, error: "Your request didn't go through. Email stephen@techtonicflow.onmicrosoft.com instead." }, 502);
+  return json({ ok: false, error: "Your request didn't go through. Email stephen@techtonicflow.com instead." }, 502);
 }
 
 export default {
